@@ -276,8 +276,8 @@ void test_heads()
 			"┗━━━━━━━━━━━━━━━━┛"};
 	test_board(test_heads_1, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/},
-		{12/*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/}});
+		{5 /*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/},
+		{12/*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/}});
 
 	constexpr std::array<std::string_view, 6> test_heads_2 = {
 			"┏━━━━━━━━━━━━━━━━┓",
@@ -300,8 +300,8 @@ void test_heads()
 			"┗━━━━━━━━━━━━━━━┻┛"};
 	test_board(test_heads_3, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/},
-		{11/*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/}});
+		{5 /*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/},
+		{11/*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/}});
 
 	constexpr std::array<std::string_view, 6> test_heads_4 = {
 			"┏━━━━━━━━━━━━━━━━┓",
@@ -312,8 +312,8 @@ void test_heads()
 			"┗━━━━━━━━━━━━━━━┻┛"};
 	test_board(test_heads_4, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	4/*y*/,	5/*final lives*/,	1/*final score*/,  9/*final length*/},
-		{11/*x*/,	4/*y*/,	5/*final lives*/,	0/*final score*/,  5/*final length*/}});
+		{5 /*x*/,	4/*y*/,	5/*final lives*/,	0/*final score*/,  5/*final length*/},
+		{11/*x*/,	4/*y*/,	5/*final lives*/,	1/*final score*/,  9/*final length*/}});
 		
 	constexpr std::array<std::string_view, 6> test_heads_5 = {
 			"┏━━━━━━━┳━━━━━━━━┓",
@@ -324,8 +324,8 @@ void test_heads()
 			"┗━━━━━━━┻━━━━━━━━┛"};
 	test_board(test_heads_5, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	1/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/},
-		{5 /*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/}});
+		{5 /*x*/,	1/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/},
+		{5 /*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/}});
 		
 	constexpr std::array<std::string_view, 6> test_heads_6 = {
 			"┏━━━━━━━┳━━━━━━━━┓",
@@ -360,8 +360,8 @@ void test_heads()
 			"┗━━━━━━━┻━━━━━━━━┛"};
 	test_board(test_heads_B, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	2/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/},
-		{5 /*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/}});
+		{5 /*x*/,	2/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/},
+		{5 /*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/}});
 
 	constexpr std::array<std::string_view, 6> test_heads_C = {
 			"........┏━━━━━━━━┓",
@@ -384,8 +384,8 @@ void test_heads()
 			"┗━━━━━━━━━━━━━━━━┛"};
 	test_board(test_heads_D, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/,	2/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/},
-		{5 /*x*/,	4/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/}});
+		{5 /*x*/,	2/*y*/,	6/*final lives*/,	1/*final score*/,  9/*final length*/},
+		{5 /*x*/,	4/*y*/,	6/*final lives*/,	0/*final score*/,  5/*final length*/}});
 
 	/* Important tests. E through F inclusive make sure the worms don't
 	   materialize if the end of the tunnel is blocked by another worm.
@@ -399,7 +399,7 @@ void test_heads()
 			"........................┣┫..............┃.┃.....",
 			".━━━━━━━━━━━━━━━━━━━━━━.┗┻━━━━━━━━━━━━━━┛.┗━━━━."};
 	test_board(test_heads_E, 4/*max regular bonuses*/, 4/*bonuses easten*/, 25/*level*/,
-		1/*seed A*/, 17/*seed B*/, 1/*seed C*/,{
+		1/*seed A*/, 17/*seed B*/, 6/*seed C*/,{
 		{5 /*x*/,	3/*y*/,	5/*final lives*/,  0/*final score*/,  5 /* final length*/},
 		{43/*x*/,	2/*y*/,	6/*final lives*/, 250/*final score*/, 45/* final length*/}});
 
@@ -412,9 +412,9 @@ void test_heads()
 			"........................┣┫............┏┛",
 			".━━━━━━━━━━━━━━━━━━━━━━.┗┻━━━━━━━━━━━━┛."};
 	test_board(test_heads_F, 5/*max regular bonuses*/, 5/*bonuses easten*/, 25/*level*/,
-		1/*seed A*/, 22/*seed B*/, 61/*seed C*/,{
+		1/*seed A*/, 36/*seed B*/, 138/*seed C*/,{
 		{5 /*x*/,	3/*y*/,	5/*final lives*/, 125/*final score*/, 25/* final length*/},
-		{33/*x*/,	3/*y*/,	5/*final lives*/, 175/*final score*/, 5/* final length*/}});
+		{33/*x*/,	3/*y*/,	5/*final lives*/, 175/*final score*/,  5/* final length*/}});
 }
 
 void test_warps()
@@ -470,9 +470,9 @@ void test_warps()
 			"┣━━━━━━┛++┃..┃",
 			"┃▶......+Q┃..┃",
 			"┗━━━━━━━━━┻━━┛"};
-	test_board(test_warps_5, 2/*max regular bonuses*/, 2/*bonuses easten*/, 1/*level*/,
+	test_board(test_warps_5, 1/*max regular bonuses*/, 1/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{5 /*x*/, 4/*y*/,	6/*final lives*/,	5 /*final score*/, 17/*final length*/}});
+		{5 /*x*/, 4/*y*/,	6/*final lives*/,	3 /*final score*/, 9/*final length*/}});
 }
 
 void test_games()
@@ -547,12 +547,12 @@ void test_games()
 "┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓........┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"};
 	test_board(test_board_8, 12/*max regular bonuses*/, 12/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{ 4/*x*/,13/*y*/,	6/*final lives*/,	23/*final score*/, 	16/*final length*/},
-		{17/*x*/,28/*y*/,	6/*final lives*/,	13/*final score*/, 	46/*final length*/},
-		{ 8/*x*/,39/*y*/,	6/*final lives*/,	21/*final score*/, 	89/*final length*/},
-		{51/*x*/,46/*y*/,	6/*final lives*/,	36/*final score*/, 149/*final length*/},
-		{83/*x*/,57/*y*/,	6/*final lives*/,	 5/*final score*/, 	10/*final length*/},
-		{38/*x*/,59/*y*/,	6/*final lives*/,	20/*final score*/, 	34/*final length*/}});
+		{ 4/*x*/,13/*y*/,	6/*final lives*/,	13/*final score*/, 	57/*final length*/},
+		{17/*x*/,28/*y*/,	6/*final lives*/,	25/*final score*/, 105/*final length*/},
+		{ 8/*x*/,39/*y*/,	6/*final lives*/,	 0/*final score*/, 	 5/*final length*/},
+		{51/*x*/,46/*y*/,	6/*final lives*/,	 0/*final score*/,   5/*final length*/},
+		{83/*x*/,57/*y*/,	6/*final lives*/,	19/*final score*/, 	81/*final length*/},
+		{38/*x*/,59/*y*/,	6/*final lives*/,	21/*final score*/, 	89/*final length*/}});
 
 	/* test because it uses the two kind of warps */
 	constexpr std::array<std::string_view, 66> test_board_11 = {
@@ -624,12 +624,12 @@ void test_games()
 "┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"};
 	test_board(test_board_11, 12/*max regular bonuses*/, 12/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{15/*x*/, 8/*y*/,	6/*final lives*/,	17/*final score*/, 	58/*final length*/},
-		{44/*x*/, 8/*y*/,	6/*final lives*/,	66/*final score*/, 164/*final length*/},
-		{76/*x*/, 8/*y*/,	6/*final lives*/,	20/*final score*/, 	85/*final length*/},
-		{15/*x*/,57/*y*/,	6/*final lives*/,	 8/*final score*/, 	37/*final length*/},
-		{48/*x*/,57/*y*/,	6/*final lives*/,	 4/*final score*/, 	21/*final length*/},
-		{76/*x*/,57/*y*/,	6/*final lives*/,	 3/*final score*/, 	17/*final length*/}});
+		{15/*x*/, 8/*y*/,	6/*final lives*/,	 9/*final score*/, 	41/*final length*/},
+		{44/*x*/, 8/*y*/,	6/*final lives*/,	 3/*final score*/,  17/*final length*/},
+		{76/*x*/, 8/*y*/,	6/*final lives*/,	14/*final score*/, 	61/*final length*/},
+		{15/*x*/,57/*y*/,	6/*final lives*/,	44/*final score*/, 181/*final length*/},
+		{48/*x*/,57/*y*/,	6/*final lives*/,	 7/*final score*/,  33/*final length*/},
+		{76/*x*/,57/*y*/,	6/*final lives*/,	 1/*final score*/, 	 9/*final length*/}});
 
 	/* test because it uses the random warp */
 	constexpr std::array<std::string_view, 66> test_board_25 = {
@@ -701,12 +701,12 @@ void test_games()
 "┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"};
 	test_board(test_board_25, 12/*max regular bonuses*/, 12/*bonuses easten*/, 1/*level*/,
 		1/*seed A*/, 0/*seed B*/, 0/*seed C*/,{
-		{20/*x*/, 6/*y*/,	6/*final lives*/,	34/*final score*/, 	14/*final length*/},
-		{63/*x*/, 6/*y*/,	6/*final lives*/,	 5/*final score*/, 	10/*final length*/},
-		{85/*x*/,11/*y*/,	6/*final lives*/,	12/*final score*/,  38/*final length*/},
-		{85/*x*/,54/*y*/,	6/*final lives*/,	 6/*final score*/, 	29/*final length*/},
-		{20/*x*/,59/*y*/,	6/*final lives*/,	33/*final score*/, 137/*final length*/},
-		{63/*x*/,59/*y*/,	5/*final lives*/,	21/*final score*/,  53/*final length*/}});
+		{20/*x*/, 6/*y*/,	6/*final lives*/,	13/*final score*/,  49/*final length*/},
+		{63/*x*/, 6/*y*/,	6/*final lives*/,	 2/*final score*/, 	 5/*final length*/},
+		{85/*x*/,11/*y*/,	6/*final lives*/,	16/*final score*/,  69/*final length*/},
+		{85/*x*/,54/*y*/,	6/*final lives*/,	45/*final score*/,  81/*final length*/},
+		{20/*x*/,59/*y*/,	5/*final lives*/,	11/*final score*/,   5/*final length*/},
+		{63/*x*/,59/*y*/,	6/*final lives*/,	59/*final score*/,  65/*final length*/}});
 }
 
 int main(int argc, char *argv[])

@@ -1114,12 +1114,16 @@ private:
 			case FIRST_RUN:
 				break;
 			case PLAYERS:
+				screen_start = std::chrono::high_resolution_clock::now();
 				break;
 			case PROGRESS:
+				screen_start = std::chrono::high_resolution_clock::now();
 				break;
 			case SPEED:
+				screen_start = std::chrono::high_resolution_clock::now();
 				break;
 			case CONTROLS:
+				screen_start = std::chrono::high_resolution_clock::now();
 				setup_controls();
 				break;
 			case GAME:
@@ -1138,12 +1142,20 @@ private:
 				break;
 			case PLAYERS:
 				save_ai_count();
+				screen_duration[0] = std::chrono::high_resolution_clock::now() - screen_start;
+				screen_duration_set[0] = true;
 				break;
 			case PROGRESS:
+				screen_duration[1] = std::chrono::high_resolution_clock::now() - screen_start;
+				screen_duration_set[1] = true;
 				break;
 			case SPEED:
+				screen_duration[2] = std::chrono::high_resolution_clock::now() - screen_start;
+				screen_duration_set[2] = true;
 				break;
 			case CONTROLS:
+				screen_duration[3] = std::chrono::high_resolution_clock::now() - screen_start;
+				screen_duration_set[3] = true;
 				break;
 			case GAME:
 				break;
@@ -1380,6 +1392,7 @@ private:
 		}
 	}
 	void delete_view();
+	uint128 get_fixed_increment();
 public:
 	void hamburger_cb()
 	{
@@ -1553,6 +1566,9 @@ private:
 	int cli_start_level;
 	bool full_screen=false;
 	bool mute=false;
+	std::chrono::high_resolution_clock::time_point screen_start;
+	std::chrono::high_resolution_clock::duration screen_duration[4];
+	bool screen_duration_set[4]={0};
 	Gtk::AboutDialog about;
 	Scores scores;
 };

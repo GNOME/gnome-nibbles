@@ -215,7 +215,7 @@ public:
 		std::function<void(const Glib::ustring &level)> set_level_description,
 		std::function<void(const std::vector<WormScore>&)> game_over,
 		std::function<void(Gtk::Widget *)> next_level_function,
-		LXM_GENERATION_ALGORITHM &rnd
+		LXM_GENERATION_ALGORITHM &rnd, uint128 fixed_increment
 	);
 	virtual ~View() override
 	{

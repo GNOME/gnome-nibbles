@@ -289,7 +289,7 @@ void NibblesWindow::setup_game()
 				[this](Gtk::Widget *pW) {/*next level*/
 					set_default_widget(*pW);
 				},
-			rnd
+			rnd, get_fixed_increment()
 		);
 	}
 	/* initial fullscreen setting */
@@ -315,6 +315,24 @@ void NibblesWindow::delete_view()
 	auto child = game_box->get_first_child();
 	if(auto view = dynamic_cast<View*>(child))
 		game_box->remove(*view);
+}
+
+uint128 NibblesWindow::get_fixed_increment()
+{
+	uint128 a=0;
+	unsigned long left_shift=128;
+	for(int i=0; i<4; i++)
+	{
+		if(screen_duration_set[i])
+		{
+			left_shift -= 32;
+			a |= static_cast<uint128>(std::chrono::duration_cast<std::chrono::nanoseconds>(screen_duration[i]).count() & 0xffffffff) << left_shift;
+		}
+	}
+	if(left_shift==128)
+		return rnd.next128();
+	else
+		return a;
 }
 
 bool NibblesWindow::pass_key_to_view(guint keycode)

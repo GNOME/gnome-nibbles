@@ -20,8 +20,6 @@
 #include <cstdlib>
 #include <iostream>
 #include <cassert>
-#include <thread>
-#include <sstream>
 #include <bit>
 
 #include <glibmm.h>
@@ -34,7 +32,6 @@
 #include <chrono>
 #include <random>
 #include <sys/syscall.h>
-#include <unistd.h>
 
 /* language */
 #include <locale>
@@ -481,32 +478,6 @@ protected:
 	}
 };
 
-auto initilise_seed()
-{
-	/* fixed increment */
-    std::stringstream ss;
-    ss << std::this_thread::get_id();
-	uint64_t thread_id = std::stoull(ss.str(), nullptr, 0);
-	uint128 fixed_increment = std::byteswap(thread_id);
-	fixed_increment<<=64;
-
-	/* lcg_seed */
-	uint128 process_id = getpid();
-
-	/* xbg_seeds */
-	auto now = std::chrono::steady_clock::now();
-	auto duration_since_boot = now.time_since_epoch();
-	uint128 nanoseconds_since_boot = std::chrono::duration_cast<std::chrono::nanoseconds>(duration_since_boot).count();
-	auto p = std::make_unique<uint8_t>();
-	uint8_t *raw_ptr = p.get();
-
-	return LXM_GENERATION_ALGORITHM(fixed_increment,
-		process_id<<64,
-		nanoseconds_since_boot<<72,/*random data from the clock*/
-		static_cast<uint128>(reinterpret_cast<std::uintptr_t>(&now))/*64 or 32 bits of random data from the stack pointer*/ | 
-			(static_cast<uint128>(reinterpret_cast<std::uintptr_t>(raw_ptr))<<64)/*64 or 32 bits of random data from the heap pointer*/);
-}
-
 int main(int argc, char* argv[])
 {
 	setlocale (LC_ALL, "");
@@ -515,9 +486,9 @@ int main(int argc, char* argv[])
 	textdomain (GETTEXT_PACKAGE);
 
 	//gtk_init();
-	auto pseudo_random=initilise_seed();
+	LXM_GENERATION_ALGORITHM rnd=LXM_GENERATION_ALGORITHM::initilise_seed();
 
-	auto application = Nibbles::create(pseudo_random);
+	auto application = Nibbles::create(rnd);
 	return application->run(argc, argv);
 }
 

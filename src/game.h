@@ -45,13 +45,13 @@ public:
 	};
 
 	/* constructor */
-	Game(LXM_GENERATION_ALGORITHM &rnd,
+	Game(LXM_GENERATION_ALGORITHM &rnd, uint128 fixed_increment,
 		std::function<void(const char *)> play_sound,
 		std::function<eWormColour(uintsys)> get_worm_settings_colour,
 		std::function<void(eWormColour, uintsys)> life_change,
 		std::function<void(eWormColour, uintsys)> score_change,
 		Progress progress, bool fakes) :
-			rnd(rnd.split()),
+			rnd(rnd.split(fixed_increment)),
 			_play_sound(play_sound), _get_worm_settings_colour(get_worm_settings_colour),
 			_life_change(life_change), _score_change(score_change),
 			progress(progress), warps(board), fakes(fakes)
