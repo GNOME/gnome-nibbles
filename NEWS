@@ -1,3 +1,10 @@
+4.6.3 - Christmas Eve (December 24) 2026
+========================================
+
+- Fix issues #90, #91 & #92
+- Improve pseudo random number generator
+  https://gitlab.gnome.org/GNOME/gnome-nibbles/-/archive/4.6.3/gnome-nibbles-4.6.3.tar.bz2
+
 4.6.2 - Canadian Thanksgiving (October 11) 2026
 ===============================================
 
