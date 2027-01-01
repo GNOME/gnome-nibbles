@@ -5,12 +5,13 @@
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2008, 2009, 2010, 2011, 2012, 2013.
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2014, 2015, 2016, 2017.
 # Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2019, 2020, 2023, 2024, 2025, 2026.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2027.
 #
 msgid ""
 msgstr "Project-Id-Version: gnome-nibbles master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-nibbles/issues/\n"
-"POT-Creation-Date: 2026-05-10 05:39+0000\n"
-"PO-Revision-Date: 2026-08-23 10:00+0100\n"
+"POT-Creation-Date: 2026-12-23 22:51+0000\n"
+"PO-Revision-Date: 2027-01-01 10:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -22,7 +23,7 @@ msgstr "Project-Id-Version: gnome-nibbles master\n"
 #. Translators: title of the window, as displayed by the window manager
 #. Translators: name of the program, as seen in the headerbar, in GNOME Shell, or in the about dialog
 #: data/org.gnome.Nibbles.desktop.in:2 data/org.gnome.Nibbles.metainfo.xml.in:7
-#: data/ui/nibbles-adw.ui:70 data/ui/nibbles.ui:69 src/gnome-nibbles.vala:58
+#: data/ui/nibbles-window.ui:65 src/definitions.h:27
 msgid "Nibbles"
 msgstr "Zizareak"
 
@@ -94,173 +95,181 @@ msgid "The speed of the worms, where ‘1’ means “fast” and ‘4’ “slo
 msgstr "Zizareen abiadura, ‘1’ balioa “azkarra” da eta ‘4’ balioa “motela”."
 
 #: data/org.gnome.Nibbles.gschema.xml:51
-msgid "Enable 3D"
-msgstr "Gaitu 3Da"
-
-#: data/org.gnome.Nibbles.gschema.xml:52
-msgid "Enable 3D."
-msgstr "Gaitu 3Da."
-
-#: data/org.gnome.Nibbles.gschema.xml:56
 msgid "Enable sounds"
 msgstr "Gaitu soinuak"
 
-#: data/org.gnome.Nibbles.gschema.xml:57
+#: data/org.gnome.Nibbles.gschema.xml:52
 msgid "Enable sounds."
 msgstr "Gaitu soinuak."
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: data/org.gnome.Nibbles.gschema.xml:61 src/gnome-nibbles.vala:85
+#: data/org.gnome.Nibbles.gschema.xml:56 src/nibbles.cpp:62
 msgid "Enable fake bonuses"
 msgstr "Gaitu gainordain faltsuak"
 
-#: data/org.gnome.Nibbles.gschema.xml:62
+#: data/org.gnome.Nibbles.gschema.xml:57
 msgid "Enable fake bonuses."
 msgstr "Gaitu gainordain faltsuak."
 
-#: data/org.gnome.Nibbles.gschema.xml:67
+#: data/org.gnome.Nibbles.gschema.xml:62
 msgid "Number of human players"
 msgstr "Giza jokalarien kopurua"
 
-#: data/org.gnome.Nibbles.gschema.xml:68
+#: data/org.gnome.Nibbles.gschema.xml:63
 msgid "Number of human players."
 msgstr "Giza jokalarien kopurua."
 
-#: data/org.gnome.Nibbles.gschema.xml:73
+#: data/org.gnome.Nibbles.gschema.xml:68
 msgid "Number of AI players"
 msgstr "AAko jokalarien kopurua"
 
-#: data/org.gnome.Nibbles.gschema.xml:74
+#: data/org.gnome.Nibbles.gschema.xml:69
 msgid "Number of AI players."
 msgstr "AAko jokalarien kopurua."
 
-#: data/org.gnome.Nibbles.gschema.xml:80 data/org.gnome.Nibbles.gschema.xml:127
-#: data/org.gnome.Nibbles.gschema.xml:174
-#: data/org.gnome.Nibbles.gschema.xml:221
-#: data/org.gnome.Nibbles.gschema.xml:268
-#: data/org.gnome.Nibbles.gschema.xml:315
+#: data/org.gnome.Nibbles.gschema.xml:75 data/org.gnome.Nibbles.gschema.xml:127
+#: data/org.gnome.Nibbles.gschema.xml:179
+#: data/org.gnome.Nibbles.gschema.xml:231
+#: data/org.gnome.Nibbles.gschema.xml:283
+#: data/org.gnome.Nibbles.gschema.xml:335
 msgid "Color to use for worm"
 msgstr "Zizarearen kolorea"
 
-#: data/org.gnome.Nibbles.gschema.xml:81 data/org.gnome.Nibbles.gschema.xml:128
-#: data/org.gnome.Nibbles.gschema.xml:175
-#: data/org.gnome.Nibbles.gschema.xml:222
-#: data/org.gnome.Nibbles.gschema.xml:269
-#: data/org.gnome.Nibbles.gschema.xml:316
+#: data/org.gnome.Nibbles.gschema.xml:76 data/org.gnome.Nibbles.gschema.xml:128
+#: data/org.gnome.Nibbles.gschema.xml:180
+#: data/org.gnome.Nibbles.gschema.xml:232
+#: data/org.gnome.Nibbles.gschema.xml:284
+#: data/org.gnome.Nibbles.gschema.xml:336
 msgid "Color to use for worm."
 msgstr "Zizarearen kolorea."
 
-#: data/org.gnome.Nibbles.gschema.xml:85 data/org.gnome.Nibbles.gschema.xml:105
-#: data/org.gnome.Nibbles.gschema.xml:132
-#: data/org.gnome.Nibbles.gschema.xml:152
-#: data/org.gnome.Nibbles.gschema.xml:179
-#: data/org.gnome.Nibbles.gschema.xml:199
-#: data/org.gnome.Nibbles.gschema.xml:226
-#: data/org.gnome.Nibbles.gschema.xml:246
-#: data/org.gnome.Nibbles.gschema.xml:273
-#: data/org.gnome.Nibbles.gschema.xml:293
-#: data/org.gnome.Nibbles.gschema.xml:320
+#: data/org.gnome.Nibbles.gschema.xml:80 data/org.gnome.Nibbles.gschema.xml:132
+#: data/org.gnome.Nibbles.gschema.xml:184
+#: data/org.gnome.Nibbles.gschema.xml:236
+#: data/org.gnome.Nibbles.gschema.xml:288
 #: data/org.gnome.Nibbles.gschema.xml:340
+msgid "Name"
+msgstr "Izena"
+
+#: data/org.gnome.Nibbles.gschema.xml:81 data/org.gnome.Nibbles.gschema.xml:133
+#: data/org.gnome.Nibbles.gschema.xml:185
+#: data/org.gnome.Nibbles.gschema.xml:237
+#: data/org.gnome.Nibbles.gschema.xml:289
+#: data/org.gnome.Nibbles.gschema.xml:341
+msgid "Last name use for worm's high score."
+msgstr "Erabilitako azken izena zizarearen puntuazio alturako."
+
+#: data/org.gnome.Nibbles.gschema.xml:85 data/org.gnome.Nibbles.gschema.xml:105
+#: data/org.gnome.Nibbles.gschema.xml:137
+#: data/org.gnome.Nibbles.gschema.xml:157
+#: data/org.gnome.Nibbles.gschema.xml:189
+#: data/org.gnome.Nibbles.gschema.xml:209
+#: data/org.gnome.Nibbles.gschema.xml:241
+#: data/org.gnome.Nibbles.gschema.xml:261
+#: data/org.gnome.Nibbles.gschema.xml:293
+#: data/org.gnome.Nibbles.gschema.xml:313
+#: data/org.gnome.Nibbles.gschema.xml:345
+#: data/org.gnome.Nibbles.gschema.xml:365
 msgid "Move up"
 msgstr "Eraman gora"
 
 #: data/org.gnome.Nibbles.gschema.xml:86 data/org.gnome.Nibbles.gschema.xml:106
-#: data/org.gnome.Nibbles.gschema.xml:133
-#: data/org.gnome.Nibbles.gschema.xml:153
-#: data/org.gnome.Nibbles.gschema.xml:180
-#: data/org.gnome.Nibbles.gschema.xml:200
-#: data/org.gnome.Nibbles.gschema.xml:227
-#: data/org.gnome.Nibbles.gschema.xml:247
-#: data/org.gnome.Nibbles.gschema.xml:274
+#: data/org.gnome.Nibbles.gschema.xml:138
+#: data/org.gnome.Nibbles.gschema.xml:158
+#: data/org.gnome.Nibbles.gschema.xml:190
+#: data/org.gnome.Nibbles.gschema.xml:210
+#: data/org.gnome.Nibbles.gschema.xml:242
+#: data/org.gnome.Nibbles.gschema.xml:262
 #: data/org.gnome.Nibbles.gschema.xml:294
-#: data/org.gnome.Nibbles.gschema.xml:321
-#: data/org.gnome.Nibbles.gschema.xml:341
+#: data/org.gnome.Nibbles.gschema.xml:314
+#: data/org.gnome.Nibbles.gschema.xml:346
+#: data/org.gnome.Nibbles.gschema.xml:366
 msgid "Key to use for motion up."
 msgstr "Gora joateko tekla."
 
 #: data/org.gnome.Nibbles.gschema.xml:90 data/org.gnome.Nibbles.gschema.xml:110
-#: data/org.gnome.Nibbles.gschema.xml:137
-#: data/org.gnome.Nibbles.gschema.xml:157
-#: data/org.gnome.Nibbles.gschema.xml:184
-#: data/org.gnome.Nibbles.gschema.xml:204
-#: data/org.gnome.Nibbles.gschema.xml:231
-#: data/org.gnome.Nibbles.gschema.xml:251
-#: data/org.gnome.Nibbles.gschema.xml:278
+#: data/org.gnome.Nibbles.gschema.xml:142
+#: data/org.gnome.Nibbles.gschema.xml:162
+#: data/org.gnome.Nibbles.gschema.xml:194
+#: data/org.gnome.Nibbles.gschema.xml:214
+#: data/org.gnome.Nibbles.gschema.xml:246
+#: data/org.gnome.Nibbles.gschema.xml:266
 #: data/org.gnome.Nibbles.gschema.xml:298
-#: data/org.gnome.Nibbles.gschema.xml:325
-#: data/org.gnome.Nibbles.gschema.xml:345
+#: data/org.gnome.Nibbles.gschema.xml:318
+#: data/org.gnome.Nibbles.gschema.xml:350
+#: data/org.gnome.Nibbles.gschema.xml:370
 msgid "Move down"
 msgstr "Eraman behera"
 
 #: data/org.gnome.Nibbles.gschema.xml:91 data/org.gnome.Nibbles.gschema.xml:111
-#: data/org.gnome.Nibbles.gschema.xml:138
-#: data/org.gnome.Nibbles.gschema.xml:158
-#: data/org.gnome.Nibbles.gschema.xml:185
-#: data/org.gnome.Nibbles.gschema.xml:205
-#: data/org.gnome.Nibbles.gschema.xml:232
-#: data/org.gnome.Nibbles.gschema.xml:252
-#: data/org.gnome.Nibbles.gschema.xml:279
+#: data/org.gnome.Nibbles.gschema.xml:143
+#: data/org.gnome.Nibbles.gschema.xml:163
+#: data/org.gnome.Nibbles.gschema.xml:195
+#: data/org.gnome.Nibbles.gschema.xml:215
+#: data/org.gnome.Nibbles.gschema.xml:247
+#: data/org.gnome.Nibbles.gschema.xml:267
 #: data/org.gnome.Nibbles.gschema.xml:299
-#: data/org.gnome.Nibbles.gschema.xml:326
-#: data/org.gnome.Nibbles.gschema.xml:346
+#: data/org.gnome.Nibbles.gschema.xml:319
+#: data/org.gnome.Nibbles.gschema.xml:351
+#: data/org.gnome.Nibbles.gschema.xml:371
 msgid "Key to use for motion down."
 msgstr "Behera joateko tekla."
 
 #: data/org.gnome.Nibbles.gschema.xml:95 data/org.gnome.Nibbles.gschema.xml:115
-#: data/org.gnome.Nibbles.gschema.xml:142
-#: data/org.gnome.Nibbles.gschema.xml:162
-#: data/org.gnome.Nibbles.gschema.xml:189
-#: data/org.gnome.Nibbles.gschema.xml:209
-#: data/org.gnome.Nibbles.gschema.xml:236
-#: data/org.gnome.Nibbles.gschema.xml:256
-#: data/org.gnome.Nibbles.gschema.xml:283
+#: data/org.gnome.Nibbles.gschema.xml:147
+#: data/org.gnome.Nibbles.gschema.xml:167
+#: data/org.gnome.Nibbles.gschema.xml:199
+#: data/org.gnome.Nibbles.gschema.xml:219
+#: data/org.gnome.Nibbles.gschema.xml:251
+#: data/org.gnome.Nibbles.gschema.xml:271
 #: data/org.gnome.Nibbles.gschema.xml:303
-#: data/org.gnome.Nibbles.gschema.xml:330
-#: data/org.gnome.Nibbles.gschema.xml:350
+#: data/org.gnome.Nibbles.gschema.xml:323
+#: data/org.gnome.Nibbles.gschema.xml:355
+#: data/org.gnome.Nibbles.gschema.xml:375
 msgid "Move left"
 msgstr "Mugitu ezkerrera"
 
 #: data/org.gnome.Nibbles.gschema.xml:96 data/org.gnome.Nibbles.gschema.xml:116
-#: data/org.gnome.Nibbles.gschema.xml:143
-#: data/org.gnome.Nibbles.gschema.xml:163
-#: data/org.gnome.Nibbles.gschema.xml:190
-#: data/org.gnome.Nibbles.gschema.xml:210
-#: data/org.gnome.Nibbles.gschema.xml:237
-#: data/org.gnome.Nibbles.gschema.xml:257
-#: data/org.gnome.Nibbles.gschema.xml:284
+#: data/org.gnome.Nibbles.gschema.xml:148
+#: data/org.gnome.Nibbles.gschema.xml:168
+#: data/org.gnome.Nibbles.gschema.xml:200
+#: data/org.gnome.Nibbles.gschema.xml:220
+#: data/org.gnome.Nibbles.gschema.xml:252
+#: data/org.gnome.Nibbles.gschema.xml:272
 #: data/org.gnome.Nibbles.gschema.xml:304
-#: data/org.gnome.Nibbles.gschema.xml:331
-#: data/org.gnome.Nibbles.gschema.xml:351
+#: data/org.gnome.Nibbles.gschema.xml:324
+#: data/org.gnome.Nibbles.gschema.xml:356
+#: data/org.gnome.Nibbles.gschema.xml:376
 msgid "Key to use for motion left."
 msgstr "Ezkerrera joateko tekla."
 
 #: data/org.gnome.Nibbles.gschema.xml:100
 #: data/org.gnome.Nibbles.gschema.xml:120
-#: data/org.gnome.Nibbles.gschema.xml:147
-#: data/org.gnome.Nibbles.gschema.xml:167
-#: data/org.gnome.Nibbles.gschema.xml:194
-#: data/org.gnome.Nibbles.gschema.xml:214
-#: data/org.gnome.Nibbles.gschema.xml:241
-#: data/org.gnome.Nibbles.gschema.xml:261
-#: data/org.gnome.Nibbles.gschema.xml:288
+#: data/org.gnome.Nibbles.gschema.xml:152
+#: data/org.gnome.Nibbles.gschema.xml:172
+#: data/org.gnome.Nibbles.gschema.xml:204
+#: data/org.gnome.Nibbles.gschema.xml:224
+#: data/org.gnome.Nibbles.gschema.xml:256
+#: data/org.gnome.Nibbles.gschema.xml:276
 #: data/org.gnome.Nibbles.gschema.xml:308
-#: data/org.gnome.Nibbles.gschema.xml:335
-#: data/org.gnome.Nibbles.gschema.xml:355
+#: data/org.gnome.Nibbles.gschema.xml:328
+#: data/org.gnome.Nibbles.gschema.xml:360
+#: data/org.gnome.Nibbles.gschema.xml:380
 msgid "Move right"
 msgstr "Mugitu eskuinera"
 
 #: data/org.gnome.Nibbles.gschema.xml:101
 #: data/org.gnome.Nibbles.gschema.xml:121
-#: data/org.gnome.Nibbles.gschema.xml:148
-#: data/org.gnome.Nibbles.gschema.xml:168
-#: data/org.gnome.Nibbles.gschema.xml:195
-#: data/org.gnome.Nibbles.gschema.xml:215
-#: data/org.gnome.Nibbles.gschema.xml:242
-#: data/org.gnome.Nibbles.gschema.xml:262
-#: data/org.gnome.Nibbles.gschema.xml:289
+#: data/org.gnome.Nibbles.gschema.xml:153
+#: data/org.gnome.Nibbles.gschema.xml:173
+#: data/org.gnome.Nibbles.gschema.xml:205
+#: data/org.gnome.Nibbles.gschema.xml:225
+#: data/org.gnome.Nibbles.gschema.xml:257
+#: data/org.gnome.Nibbles.gschema.xml:277
 #: data/org.gnome.Nibbles.gschema.xml:309
-#: data/org.gnome.Nibbles.gschema.xml:336
-#: data/org.gnome.Nibbles.gschema.xml:356
+#: data/org.gnome.Nibbles.gschema.xml:329
+#: data/org.gnome.Nibbles.gschema.xml:361
+#: data/org.gnome.Nibbles.gschema.xml:381
 msgid "Key to use for motion right."
 msgstr "Eskuinera joateko tekla."
 
@@ -298,77 +307,9 @@ msgstr "1. maila 5 jokalarirekin"
 msgid "Level 18 with 6 players"
 msgstr "18. maila 6 jokalarirekin"
 
-#. Translators: the name of the app's developers, seen in the About dialog
-#: data/org.gnome.Nibbles.metainfo.xml.in:92 src/gnome-nibbles.vala:425
+#: data/org.gnome.Nibbles.metainfo.xml.in:96
 msgid "The GNOME Project"
 msgstr "GNOME proiektua"
-
-#. Translators: title of the Are You Sure? window
-#: data/ui/are-you-sure.ui:27
-msgid "Are You Sure?"
-msgstr "Ziur zaude?"
-
-#. Translators: negative response button to Are You Sure? window
-#: data/ui/are-you-sure.ui:85
-msgid "No"
-msgstr "Ez"
-
-#. Translators: positive response button to Are You Sure? window
-#: data/ui/are-you-sure.ui:96
-msgid "Yes"
-msgstr "Bai"
-
-#. Translators: title of one of the panels displayed during game configuration; the panel allows the method of progress through game's boards to be chosen
-#: data/ui/board-progress.ui:39
-msgid "Board Progress"
-msgstr "Mahaien aurrerapena"
-
-#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; sets the next board to the previous board + 1
-#: data/ui/board-progress.ui:62
-msgid "_Levels 1 through 26 in sequential order"
-msgstr "1. mailatik 26.era, ordena _sekuentzialean"
-
-#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; sets the next board to a random board
-#: data/ui/board-progress.ui:75
-msgid "_Random Levels"
-msgstr "_Ausazko mailak"
-
-#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; the game stays on a single board
-#: data/ui/board-progress.ui:92
-msgid "_Fixed Level"
-msgstr "Maila _finkoa"
-
-#. Translators: label of a button in the "Board Progress" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
-#. Translators: label of a button in the "Number of players" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
-#. Translators: label of a button in the "Preferences" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
-#: data/ui/board-progress.ui:116 data/ui/players.ui:253 data/ui/speed.ui:149
-msgid "_Next"
-msgstr "_Hurrengoa"
-
-#. Translators: title of one of the panels displayed during game configuration; the panel shows the keyboard controls of each player
-#: data/ui/controls.ui:39
-msgid "Controls"
-msgstr "Kontrolak"
-
-#. Translators: label of a button in the last panel displayed during game configuration (the "Controls" one); starts the game
-#: data/ui/controls.ui:60
-msgid "_Start"
-msgstr "_Hasi"
-
-#. Translators: label displayed on a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
-#: data/ui/first-run-adw.ui:31 data/ui/first-run.ui:48
-msgid "Welcome, worms."
-msgstr "Ongi etorri zizareok!"
-
-#. Translators: label displayed on a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
-#: data/ui/first-run-adw.ui:33 data/ui/first-run.ui:57
-msgid "Eat the treats before the other worms, but don’t hit anything!"
-msgstr "Jan gauzak beste zizareek baino lehenago, baina ez ukitu ezer!"
-
-#. Translators: label of a button in a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
-#: data/ui/first-run-adw.ui:38 data/ui/first-run.ui:68
-msgid "Let’s _Play"
-msgstr "Joka _dezagun"
 
 #. Translators: header of the "Next screen" and "Previous screen" shortcuts section
 #: data/ui/help-overlay.ui:30
@@ -386,7 +327,7 @@ msgstr "Hurrengo pantaila"
 #: data/ui/help-overlay.ui:41
 msgctxt "shortcut window"
 msgid "Previous screen"
-msgstr "Aurreko pantala"
+msgstr "Aurreko pantaila"
 
 #. Translators: header of the "Start a new game" and "Pause or unpause" shortcuts section
 #: data/ui/help-overlay.ui:50
@@ -449,177 +390,205 @@ msgid "Quit"
 msgstr "Irten"
 
 #. Translators: toggleable entry of the hamburger menu (with a mnemonic that appears when pressing Alt); mutes or unmutes game sound
-#: data/ui/nibbles-adw.ui:29 data/ui/nibbles.ui:28
+#: data/ui/nibbles-window.ui:29
 msgid "_Sound"
 msgstr "_Soinua"
 
-#. Translators: toggleable entry of the hamburger menu (with a mnemonic that appears when pressing Alt); switched between 2D & 3D views
-#: data/ui/nibbles-adw.ui:34 data/ui/nibbles.ui:33
-msgid "_3D View"
-msgstr "_3D ikuspegia"
-
 #. Translators: toggleable entry of the hamburger menu (with a mnemonic that appears when pressing Alt); switch to full screen mode
-#: data/ui/nibbles-adw.ui:39 data/ui/nibbles.ui:38
+#: data/ui/nibbles-window.ui:34
 msgid "_Full screen"
 msgstr "_Pantaila osoa"
 
 #. Translators: entry of the hamburger menu (with a mnemonic that appears when pressing Alt); opens the Scores dialog
-#: data/ui/nibbles-adw.ui:46 data/ui/nibbles.ui:45
+#: data/ui/nibbles-window.ui:41
 msgid "_Scores"
 msgstr "_Puntuazioak"
 
 #. Translators: entry of the hamburger menu (with a mnemonic that appears when pressing Alt); displays Keyboard Shortcuts dialog
-#: data/ui/nibbles-adw.ui:53 data/ui/nibbles.ui:52
+#: data/ui/nibbles-window.ui:48
 msgid "_Keyboard Shortcuts"
 msgstr "Las_ter-teklak"
 
 #. Translators: entry of the hamburger menu (with a mnemonic that appears when pressing Alt); opens the help of the application
-#: data/ui/nibbles-adw.ui:58 data/ui/nibbles.ui:57
+#: data/ui/nibbles-window.ui:53
 msgid "_Help"
 msgstr "_Laguntza"
 
 #. Translators: entry of the hamburger menu (with a mnemonic that appears when pressing Alt); opens the About dialog
-#: data/ui/nibbles-adw.ui:63 data/ui/nibbles.ui:62
+#: data/ui/nibbles-window.ui:58
 msgid "_About Nibbles"
 msgstr "Nibbles jokoari _buruz"
 
-#. Translators: tooltip of a button of the headerbar, visible during a game; starts a new game
-#: data/ui/nibbles-adw.ui:84
+#. Translators: tool tip for new game tool bar button
+#: data/ui/nibbles-window.ui:75
 msgid "New Game"
 msgstr "Joko berria"
 
-#. Translators: tooltip of the hamburger menu
-#: data/ui/nibbles-adw.ui:95
-msgid "Main Menu"
-msgstr "Menu nagusia"
+#. Translators: tool tip for hamburger menu tool bar button
+#: data/ui/nibbles-window.ui:92
+msgid "Open Menu"
+msgstr "Ireki menua"
 
-#. Translators: tooltip of a button of the headerbar, visible during a game; pauses the game
-#. Translators: tooltip of the pause button, when the game is running
-#: data/ui/nibbles-adw.ui:110 src/nibbles-window.vala:726
-msgid "Pause"
-msgstr "Pausatu"
-
-#. Translators: text displayed at the bottom of the window, when the game is paused
-#: data/ui/nibbles-adw.ui:191 data/ui/nibbles.ui:190
-msgid "Paused"
-msgstr "Pausatuta"
-
-#. Translators: label of a button of the headerbar, visible during a game (with a mnemonic that appears when pressing Alt); starts a new game
-#: data/ui/nibbles.ui:82 src/nibbles-window.vala:623
-msgid "_New Game"
-msgstr "_Joko berria"
-
-#. Translators: label of a button of the headerbar, visible during a game (with a mnemonic that appears when pressing Alt); pauses the game
-#. duplicated in nibbles.ui
-#. duplicated in nibbles.ui
-#. Translators: label of the Pause button, when the game is running
-#: data/ui/nibbles.ui:107 src/nibbles-window.vala:730
-msgid "_Pause"
-msgstr "Pau_satu"
+#. Translators: tool tip for pause/resume tool bar button
+#: data/ui/nibbles-window.ui:108
+msgid "Pause/Resume Game"
+msgstr "Pausatu/Berrabiarazi jokoa"
 
 #. Translators: title of one of the panels displayed during game configuration; the panel allows to change the number of human and ai worms
-#: data/ui/players.ui:47
+#: data/ui/nibbles-window.ui:160
 msgid "Number of Players"
 msgstr "Jokalari kopurua"
 
 #. Translators: label in one of the panels displayed during game configuration; allows to choose if the game has 1/2/3/4 human players
-#: data/ui/players.ui:67
+#: data/ui/nibbles-window.ui:180
 msgid "Select the number of human players."
 msgstr "Hautatu giza jokalarien kopurua."
 
 #. Translators: in the "Number of players" configuration screen, label of a button allowing to play a solo game against AIs (with a mnemonic that appears when pressing Alt)
-#: data/ui/players.ui:84
+#: data/ui/nibbles-window.ui:197
 msgid "_1"
 msgstr "_1"
 
 #. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with 2 human players (with a mnemonic that appears when pressing Alt)
-#: data/ui/players.ui:98
+#: data/ui/nibbles-window.ui:213
 msgid "_2"
 msgstr "_2"
 
 #. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with 3 human players (with a mnemonic that appears when pressing Alt)
-#: data/ui/players.ui:114
+#: data/ui/nibbles-window.ui:229
 msgid "_3"
 msgstr "_3"
 
 #. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with 4 human players (with a mnemonic that appears when pressing Alt)
-#: data/ui/players.ui:130
+#: data/ui/nibbles-window.ui:245
 msgid "_4"
 msgstr "_4"
 
 #. Translators: label in one of the panels displayed during game configuration; allows to choose if the game has 0/1/2/3/4/5 ai-controlled worms
-#: data/ui/players.ui:156
+#: data/ui/nibbles-window.ui:271
 msgid "Select the number of computer players."
 msgstr "Hautatu ordenagailu-jokalarien kopurua."
 
-#: data/ui/players.ui:172 data/ui/players.ui:187 data/ui/players.ui:202
-#: data/ui/players.ui:217 data/ui/players.ui:232
+#: data/ui/nibbles-window.ui:287 data/ui/nibbles-window.ui:302
+#: data/ui/nibbles-window.ui:317 data/ui/nibbles-window.ui:332
+#: data/ui/nibbles-window.ui:347
 msgid "x"
 msgstr "x"
 
+#. Translators: label of a button in the "Number of players" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
+#. Translators: label of a button in the "Board Progress" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
+#. Translators: label of a button in the "Preferences" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); switch to next panel
+#: data/ui/nibbles-window.ui:368 data/ui/nibbles-window.ui:485
+#: data/ui/nibbles-window.ui:632
+msgid "_Next"
+msgstr "_Hurrengoa"
+
+#. Translators: title of one of the panels displayed during game configuration; the panel allows the method of progress through game's boards to be chosen
+#: data/ui/nibbles-window.ui:408
+msgid "Board Progress"
+msgstr "Mahaien aurrerapena"
+
+#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; sets the next board to the previous board + 1
+#: data/ui/nibbles-window.ui:431
+msgid "_Levels 1 through 26 in sequential order"
+msgstr "1. mailatik 26.era, ordena _sekuentzialean"
+
+#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; sets the next board to a random board
+#: data/ui/nibbles-window.ui:444
+msgid "_Random Levels"
+msgstr "_Ausazko mailak"
+
+#. Translators: title of a radiobutton in the "Board Progress" panel displayed during game configuration; the game stays on a single board
+#: data/ui/nibbles-window.ui:461
+msgid "_Fixed Level"
+msgstr "Maila _finkoa"
+
 #. Translators: title of one of the panels displayed during game configuration; the panel allows to change the worms speed (notably)
-#: data/ui/speed.ui:41
-msgid "Preferences"
-msgstr "Hobespenak"
+#: data/ui/nibbles-window.ui:524
+msgid "Speed and Fakes"
+msgstr "Abiadura eta gezurrezkoak"
 
 #. Translators: title of a radiobutton in the "Preferences" panel displayed during game configuration; sets worms speed to "really slow"
-#: data/ui/speed.ui:64
+#: data/ui/nibbles-window.ui:547
 msgid "_Beginner"
 msgstr "_Hasiberria"
 
 #. Translators: title of a radiobutton in the "Preferences" panel displayed during game configuration; sets worms speed to "quite slow"
-#: data/ui/speed.ui:80
+#: data/ui/nibbles-window.ui:563
 msgid "_Slow"
 msgstr "_Motela"
 
 #. Translators: title of a radiobutton in the "Preferences" panel displayed during game configuration; sets worms speed to "normal"
-#: data/ui/speed.ui:96
+#: data/ui/nibbles-window.ui:579
 msgid "_Medium"
 msgstr "_Tartekoa"
 
 #. Translators: title of a radiobutton in the "Preferences" panel displayed during game configuration; sets worms speed to "fast"
-#: data/ui/speed.ui:112
+#: data/ui/nibbles-window.ui:595
 msgid "_Fast"
 msgstr "_Bizkorra"
 
 #. Translators: label of a togglebutton in the "Preferences" panel displayed during game configuration (with a mnemonic that appears when pressing Alt); activates fake bonuses
-#: data/ui/speed.ui:136
+#: data/ui/nibbles-window.ui:619
 msgid "_Enable fake bonuses"
 msgstr "_Gaitu gainordain faltsuak"
 
-#. Translators: text displayed in a screen showing the keys used by the players; the %d is replaced by the number that identifies the player
-#: src/controls.vala:221
-#, c-format
-msgid "Player %d"
-msgstr "%d. jokalaria"
+#. Translators: title of one of the panels displayed during game configuration; the panel shows the keyboard controls of each player
+#: data/ui/nibbles-window.ui:668
+msgid "Controls"
+msgstr "Kontrolak"
 
-#. Translators: text displayed in a message box directing the player to press the key they want to use to direct the worm up the screen
-#: src/controls.vala:276
-msgid "Press a key for up."
-msgstr "Sakatu tekla bat gorantz joateko."
+#. Translators: label of a button in the last panel displayed during game configuration (the "Controls" one); starts the game
+#: data/ui/nibbles-window.ui:693
+msgid "_Start"
+msgstr "_Hasi"
 
-#. Translators: text displayed in a message box directing the player to press the key they want to use to direct the worm down the screen
-#: src/controls.vala:296
-msgid "Press a key for down."
-msgstr "Sakatu tekla bat beherantz joateko."
+#. Translators: label displayed on a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
+#: data/ui/nibbles-window.ui:738
+msgid "Welcome, worms."
+msgstr "Ongi etorri zizareok!"
 
-#. Translators: text displayed in a message box directing the player to press the key they want to use to direct the worm left
-#: src/controls.vala:316
-msgid "Press a key for left."
-msgstr "Sakatu tekla bat ezkerrerantz joateko."
+#. Translators: label displayed on a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
+#: data/ui/nibbles-window.ui:747
+msgid "Eat the treats before the other worms, but don’t hit anything!"
+msgstr "Jan gauzak beste zizareek baino lehenago, baina ez ukitu ezer!"
 
-#. Translators: text displayed in a message box directing the player to press the key they want to use to direct the worm right
-#: src/controls.vala:336
-msgid "Press a key for right."
-msgstr "Sakatu tekla bat eskuinerantz joateko."
+#. Translators: label of a button in a panel shown only the first time the game is launched; to see it, launch `dconf write /org/gnome/nibbles/first-run 'true'` before launching the game
+#: data/ui/nibbles-window.ui:758
+msgid "Let’s _Play"
+msgstr "Joka _dezagun"
+
+#. Build the layout
+#. Translators: text displayed in the negative button of a confirming message box
+#: src/confirm.h:45
+msgid "_No"
+msgstr "E_z"
+
+#. Translators: text displayed in the positive button of a confirming message box
+#: src/confirm.h:48
+msgid "_Yes"
+msgstr "_Bai"
+
+#. Build the layout
+#. Translators: text displayed in the button of the inform dialogue
+#. Build the layout
+#. Translators: text displayed in the button of the dialogue
+#: src/inform.h:45 src/new_high_score.h:50
+msgid "_Close"
+msgstr "It_xi"
+
+#. Translators: title for a window that records the player's new high score
+#: src/new_high_score.h:27
+msgid "New High Score"
+msgstr "Puntuazio altu berria"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:82
+#: src/nibbles.cpp:59
 msgid "Disable fake bonuses"
 msgstr "Desgaitu gainordain faltsuak"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:88
+#: src/nibbles.cpp:65
 msgid "Start at given level (1-26)"
 msgstr "Hasi emandako mailan (1-26)"
 
@@ -628,1268 +597,1913 @@ msgstr "Hasi emandako mailan (1-26)"
 #. Translators: in the command-line options description, text to indicate the user should specify number of nibbles, see 'gnome-nibbles --help'
 #. Translators: in the command-line options description, text to indicate the user should specify number of players, see 'gnome-nibbles --help'
 #. Translators: in the command-line options description, text to indicate the user should specify the worms speed, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:91 src/gnome-nibbles.vala:97
-#: src/gnome-nibbles.vala:103 src/gnome-nibbles.vala:109
-#: src/gnome-nibbles.vala:115
+#: src/nibbles.cpp:67 src/nibbles.cpp:72 src/nibbles.cpp:77 src/nibbles.cpp:82
+#: src/nibbles.cpp:87
 msgid "NUMBER"
 msgstr "ZENBAKIA"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:94
+#: src/nibbles.cpp:70
 msgid ""
 "Method of progress through the boards (0 - sequentially, 1 - randomly, 2 - "
 "fixed board)"
 msgstr "Mahai batetik besterako aurrerapen-metodoa (0 - sekuentzialki, 1 - ausaz, 2 - mahai finkoa)"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:100
+#: src/nibbles.cpp:75
 msgid "Set number of nibbles (4-6)"
-msgstr "Ezarri nibble kopurua (4-6)"
+msgstr "Ezarri zizare kopurua (4-6)"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:106
+#: src/nibbles.cpp:80
 msgid "Set number of players (1-4)"
 msgstr "Ezarri jokalari kopurua (1-4)"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:112
+#: src/nibbles.cpp:85
 msgid "Set worms speed (4-1, 4 for slow)"
 msgstr "Ezarri zizareen abiadura (4-1, 4 motela da)"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:118
-msgid "Set three dimensional view"
-msgstr "Ezarri hiru dimentsiotako ikuspegia"
-
-#. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:121
-msgid "Set two dimensional view"
-msgstr "Ezarri bi dimentsiotako ikuspegia"
-
-#. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:124
+#: src/nibbles.cpp:90
 msgid "Start playing"
 msgstr "Hasi jokatzen"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:127
+#: src/nibbles.cpp:93
 msgid "Turn off the sound"
 msgstr "Desaktibatu soinua"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:130
+#: src/nibbles.cpp:96
 msgid "Turn on the sound"
 msgstr "Aktibatu soinua"
 
 #. Translators: command-line option description, see 'gnome-nibbles --help'
-#: src/gnome-nibbles.vala:133
-msgid "Show release version"
-msgstr "Erakutsi argitaratze-bertsioa"
+#: src/nibbles.cpp:99
+msgid "Show release version and exit"
+msgstr "Erakutsi bertsioaren informazioa eta irten"
 
 #. Translators: command-line error message, displayed for an invalid start level request; see 'gnome-nibbles -l 0'
-#: src/gnome-nibbles.vala:172
-msgid "Start level should only be between 1 and 26."
-msgstr "Hasiera-mailak 1 eta 26 artekoa izan behar du."
+#: src/nibbles.cpp:235
+msgid "Start level must be between 1 and 26 inclusive."
+msgstr "Hasierako mailak 1 eta 26 artean egon behar du."
 
 #. Translators: command-line error message, displayed for an invalid progress method request; see 'gnome-nibbles --progress'
-#: src/gnome-nibbles.vala:178
-msgid ""
-"Progress method should be; 0 - sequentially, 1 - randomly, 2 - fixed board."
-msgstr "Aurrerapen-metodoak honakoa behar du izan; 0 - sekuentziala, 1 - ausazkoa, 2 - mahai finkoa."
+#: src/nibbles.cpp:265
+msgid "Progress method should be; sequentially, randomly, or fixed board."
+msgstr "Aurrerapen-metodoak sekuentziala, ausazkoa, mahai finkokoa izan behar du."
 
-#. Translators: command-line error message, displayed for an invalid number of nibbles; see 'gnome-nibbles -n 1'
-#: src/gnome-nibbles.vala:184
-msgid "There could only be between 4 and 6 nibbles."
-msgstr "4 eta 6 nibble artean soilik izan daitezke."
+#. Translators: command-line error message, displayed for an invalid progress method request; see 'gnome-nibbles --progress'
+#: src/nibbles.cpp:288
+msgid ""
+"Progress method should be; s for sequentially, r for randomly or f for fixed "
+"board."
+msgstr "Aurrerapen-metodoak honakoa izan behar du; s sekuentzialerako,  r ausazkorako edo f mahai finkokorako."
+
+#. Translators: command-line error message, displayed for an invalid progress method request; see 'gnome-nibbles --progress'
+#: src/nibbles.cpp:316 src/nibbles.cpp:323
+msgid ""
+"Progress method should be; 0 - sequentially, 1 - randomly or 2 - fixed board."
+msgstr "Aurrerapen-metodoak honakoa izan behar du; 0 - sekuentziala, 1 - ausazkoa, 2 - mahai finkoa."
 
 #. Translators: command-line error message, displayed for an invalid number of players; see 'gnome-nibbles -p 5'
-#: src/gnome-nibbles.vala:190
-msgid "There could only be between 1 and 4 players."
-msgstr "1 eta 4 jokalari artean soilik izan daitezke."
+#: src/nibbles.cpp:336
+msgid "Players must be between 1 and 4 inclusive."
+msgstr "Jokalariek 1 eta 4 artean izan behar dute."
 
-#. Translators: command-line error message, displayed for an invalid given worms speed; see 'gnome-nibbles -s 5'
-#: src/gnome-nibbles.vala:196
-msgid "Speed should be between 4 (slow) and 1 (fast)."
-msgstr "Abiadurak 4 (motela) eta 1 (azkarra) artekoa izan behar du."
+#. Translators: command-line error message, displayed for an invalid number of nibbles; see 'gnome-nibbles -n 0'
+#: src/nibbles.cpp:349 src/nibbles.cpp:365
+msgid "Nibbles must be between "
+msgstr "Zizareek egon behar dute "
+
+#: src/nibbles.cpp:349 src/nibbles.cpp:365
+msgid " and 6 inclusive."
+msgstr " eta 6 artean."
+
+#. Translators: command-line error message, displayed for an invalid number of players; see 'gnome-nibbles -s 5'
+#: src/nibbles.cpp:378
+msgid "Speed must be between 1(fast) and 4(beginner) inclusive."
+msgstr "Abiadurek 1 (azkarra) eta 4 (hasiberria) artean egon behar dute."
 
 #. Translators: command-line error message, displayed for an invalid combination of options; see 'gnome-nibbles -d -e'
-#: src/gnome-nibbles.vala:205
+#: src/nibbles.cpp:392
 msgid ""
 "Options --disable-fakes (-d) and --enable-fakes (-e) are mutually exclusive."
-msgstr "“--disable-fakes” (-d) eta “--enable-fakes” (-e) argumentuak elkarrekiko esklusiboak dira."
+msgstr "'--disable-fakes (-d)' eta '--enable-fakes (-e)' argumentuak ezin dira aldi berean erabili."
 
-#. Translators: command-line error message, displayed for an invalid combination of options; see 'gnome-nibbles -3 -2'
-#: src/gnome-nibbles.vala:217
-msgid "Options --3D (-3) and --2D (-2) are mutually exclusive."
-msgstr "--3D (-3) eta --2D (-2) aukerek elkar baztertzen dute."
+#. Translators: command-line error message, displayed for an invalid combination of options; see 'gnome-nibbles --mute --unmute'
+#: src/nibbles.cpp:415
+msgid "Options --mute and --unmute are mutually exclusive."
+msgstr "¡--mute¡ eta ¡--unmute¡ aukerak ezin dira aldi berean erabili."
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:389
+#: src/nibbles-window.cpp:481
 msgid "Sean MacIsaac"
 msgstr "Sean MacIsaac"
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:393
+#: src/nibbles-window.cpp:483
 msgid "Ian Peters"
 msgstr "Ian Peters"
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:397
+#: src/nibbles-window.cpp:485
 msgid "Andreas Røsdal"
 msgstr "Andreas Røsdal"
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:401
+#: src/nibbles-window.cpp:487
 msgid "Guillaume Beland"
 msgstr "Guillaume Beland"
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:405
+#: src/nibbles-window.cpp:489
 msgid "Iulian-Gabriel Radu"
 msgstr "Iulian-Gabriel Radu"
 
 #. Translators: text crediting an author, in the about dialog
-#: src/gnome-nibbles.vala:409
+#: src/nibbles-window.cpp:491
 msgid "Ben Corby"
 msgstr "Ben Corby"
 
 #. Translators: text crediting a documenter, in the about dialog
-#: src/gnome-nibbles.vala:413
+#: src/nibbles-window.cpp:495
 msgid "Kevin Breit"
 msgstr "Kevin Breit"
 
 #. Translators: text crediting a designer, in the about dialog
-#: src/gnome-nibbles.vala:417
+#: src/nibbles-window.cpp:498
 msgid "Allan Day"
 msgstr "Allan Day"
 
+#. Translators: text crediting some maintainers, seen in the About dialog
+#: src/nibbles-window.cpp:502
+msgid "Copyright © 1999-2008 – Sean MacIsaac, Ian Peters, Andreas Røsdal\n"
+msgstr "Copyright © 1999-2008 – Sean MacIsaac, Ian Peters, Andreas Røsdal\n"
+
+#. Translators: text crediting a maintainer, seen in the About dialog
+#: src/nibbles-window.cpp:504
+msgid "Copyright © 2009 – Guillaume Beland\n"
+msgstr "Copyright © 2009 – Guillaume Beland\n"
+
+#. Translators: text crediting a maintainer, seen in the About dialog
+#: src/nibbles-window.cpp:506
+msgid "Copyright © 2015-2020 – Iulian-Gabriel Radu\n"
+msgstr "Copyright © 2015-2020 – Iulian-Gabriel Radu\n"
+
+#. Translators: text crediting a maintainer, seen in the About dialog
+#: src/nibbles-window.cpp:508
+msgid "Copyright © 2022-2026 – Ben Corby"
+msgstr "Copyright © 2022-2026 – Ben Corby"
+
+#. Translators: about dialog text; this string should be replaced by a text crediting yourselves and your translation team, or should be left empty. Do not translate literally!
+#: src/nibbles-window.cpp:520
+msgid "translator-credits"
+msgstr "translator-credits"
+
 #. Translators: small description of the game, seen in the About dialog
-#: src/gnome-nibbles.vala:436
+#: src/nibbles-window.cpp:523
 msgid "A worm game for GNOME"
 msgstr "GNOMEren zizare-jokoa"
 
-#. Translators: text crediting some maintainers, seen in the About dialog
-#: src/gnome-nibbles.vala:441
-msgid "Copyright © 1999-2008 – Sean MacIsaac, Ian Peters, Andreas Røsdal"
-msgstr "Copyright © 1999-2008 – Sean MacIsaac, Ian Peters, Andreas Røsdal"
+#. Translators: text displayed in a message box directing the player to press the key they want to use for up
+#: src/nibbles-window.cpp:859
+msgid "Press a key for up."
+msgstr "Sakatu tekla bat gorantz joateko."
 
-#. Translators: text crediting a maintainer, seen in the About dialog
-#: src/gnome-nibbles.vala:445
-msgid "Copyright © 2009 – Guillaume Beland"
-msgstr "Copyright © 2009 – Guillaume Beland"
+#. Translators: text displayed in a message box directing the player to press the key they want to use for left
+#: src/nibbles-window.cpp:871
+msgid "Press a key for left."
+msgstr "Sakatu tekla bat ezkerrerantz joateko."
 
-#. Translators: text crediting a maintainer, seen in the About dialog; the %u is replaced with the years of start and end
-#: src/gnome-nibbles.vala:449
-#, c-format
-msgid "Copyright © %u-%u – Iulian-Gabriel Radu"
-msgstr "Copyright © %u-%u – Iulian-Gabriel Radu"
+#. Translators: text displayed in a message box directing the player to press the key they want to use for right
+#: src/nibbles-window.cpp:883
+msgid "Press a key for right."
+msgstr "Sakatu tekla bat eskuinerantz joateko."
 
-#. Translators: text crediting a maintainer, seen in the About dialog; the %u is replaced with the years of start and end
-#: src/gnome-nibbles.vala:453
-#, c-format
-msgid "Copyright © %u-%u – Ben Corby"
-msgstr "Copyright © %u-%u – Ben Corby"
+#. Translators: text displayed in a message box directing the player to press the key they want to use for down
+#: src/nibbles-window.cpp:895
+msgid "Press a key for down."
+msgstr "Sakatu tekla bat beherantz joateko."
 
-#. Translators: about dialog text; this string should be replaced by a text crediting yourselves and your translation team, or should be left empty. Do not translate literally!
-#: src/gnome-nibbles.vala:457 src/gnome-nibbles.vala:467
-msgid "translator-credits"
-msgstr "Asier Sarasua Garmendia <asiersarasua@ni.eus>"
+#. Translators: text displayed in a message box directing the player to select the color they want for the worm
+#: src/nibbles-window.cpp:1119
+msgid "Select Your Color"
+msgstr "Hautatu zure kolorea"
 
-#. Translators: One second to go until the game starts.
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with one AI, appearing when there are 3 or 4 humans set
-#: src/nibbles-view.vala:672 src/players.vala:43
-msgid "1"
-msgstr "1"
+#. Translators: text displayed at the top of the high scores dialogue
+#: src/nibbles-window.cpp:1708
+msgid "Fast"
+msgstr "Azkarra"
 
-#. Translators: Two seconds to go until the game starts.
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with two AIs, appearing when there are 2, 3 or 4 humans set
-#: src/nibbles-view.vala:675 src/players.vala:46
-msgid "2"
-msgstr "2"
+#: src/nibbles-window.cpp:1709
+msgid "Medium"
+msgstr "Tartekoa"
 
-#. Translators: Three seconds to go until the game starts.
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with three AIs, appearing when there are 1, 2 or 3 humans set
-#: src/nibbles-view.vala:678 src/players.vala:49
-msgid "3"
-msgstr "3"
+#: src/nibbles-window.cpp:1710
+msgid "Slow"
+msgstr "Motela"
+
+#: src/nibbles-window.cpp:1711
+msgid "Beginner"
+msgstr "Hasiberria"
+
+#: src/nibbles-window.cpp:1712
+msgid "Fast with fakes"
+msgstr "Azkarra gezurrezkoekin"
+
+#: src/nibbles-window.cpp:1713
+msgid "Medium with fakes"
+msgstr "Tartekoa gezurrezkoekin"
+
+#: src/nibbles-window.cpp:1714
+msgid "Slow with fakes"
+msgstr "Motela gezurrezkoekin"
+
+#: src/nibbles-window.cpp:1715
+msgid "Beginner with fakes"
+msgstr "Hasiberria gezurrezkoekin"
+
+#: src/nibbles-window.cpp:1716
+msgid "Fast fixed on level 1"
+msgstr "Azkarra, 1. mailan"
+
+#: src/nibbles-window.cpp:1717
+msgid "Medium fixed on level 1"
+msgstr "Tartekoa, 1. mailan"
+
+#: src/nibbles-window.cpp:1718
+msgid "Slow fixed on level 1"
+msgstr "Motela, 1. mailan"
+
+#: src/nibbles-window.cpp:1719
+msgid "Beginner fixed on level 1"
+msgstr "Hasiberria, 1. mailan"
+
+#: src/nibbles-window.cpp:1720
+msgid "Fast with fakes, fixed on level 1"
+msgstr "Azkarra gezurrezkoekin, 1. mailan"
+
+#: src/nibbles-window.cpp:1721
+msgid "Medium with fakes, fixed on level 1"
+msgstr "Tartekoa gezurrezkoekin, 1. mailan"
+
+#: src/nibbles-window.cpp:1722
+msgid "Slow with fakes, fixed on level 1"
+msgstr "Motela gezurrezkoekin, 1. mailan"
+
+#: src/nibbles-window.cpp:1723
+msgid "Beginner with fakes, fixed on level 1"
+msgstr "Hasiberria gezurrezkoekin, 1. mailan"
+
+#: src/nibbles-window.cpp:1724
+msgid "Fast fixed on level 2"
+msgstr "Azkarra, 2. mailan"
+
+#: src/nibbles-window.cpp:1725
+msgid "Medium fixed on level 2"
+msgstr "Tartekoa, 2. mailan"
+
+#: src/nibbles-window.cpp:1726
+msgid "Slow fixed on level 2"
+msgstr "Motela, 2. mailan"
+
+#: src/nibbles-window.cpp:1727
+msgid "Beginner fixed on level 2"
+msgstr "Hasiberria, 2. mailan"
+
+#: src/nibbles-window.cpp:1728
+msgid "Fast with fakes, fixed on level 2"
+msgstr "Azkarra gezurrezkoekin, 2. mailan"
+
+#: src/nibbles-window.cpp:1729
+msgid "Medium with fakes, fixed on level 2"
+msgstr "Tartekoa gezurrezkoekin, 2. mailan"
+
+#: src/nibbles-window.cpp:1730
+msgid "Slow with fakes, fixed on level 2"
+msgstr "Motela gezurrezkoekin, 2. mailan"
+
+#: src/nibbles-window.cpp:1731
+msgid "Beginner with fakes, fixed on level 2"
+msgstr "Hasiberria gezurrezkoekin, 2. mailan"
+
+#: src/nibbles-window.cpp:1732
+msgid "Fast fixed on level 3"
+msgstr "Azkarra, 3. mailan"
+
+#: src/nibbles-window.cpp:1733
+msgid "Medium fixed on level 3"
+msgstr "Tartekoa, 3. mailan"
+
+#: src/nibbles-window.cpp:1734
+msgid "Slow fixed on level 3"
+msgstr "Motela, 3. mailan"
+
+#: src/nibbles-window.cpp:1735
+msgid "Beginner fixed on level 3"
+msgstr "Hasiberria, 3. mailan"
+
+#: src/nibbles-window.cpp:1736
+msgid "Fast with fakes, fixed on level 3"
+msgstr "Azkarra gezurrezkoekin, 3. mailan"
+
+#: src/nibbles-window.cpp:1737
+msgid "Medium with fakes, fixed on level 3"
+msgstr "Tartekoa gezurrezkoekin, 3. mailan"
+
+#: src/nibbles-window.cpp:1738
+msgid "Slow with fakes, fixed on level 3"
+msgstr "Motela gezurrezkoekin, 3. mailan"
+
+#: src/nibbles-window.cpp:1739
+msgid "Beginner with fakes, fixed on level 3"
+msgstr "Hasiberria gezurrezkoekin, 3. mailan"
+
+#: src/nibbles-window.cpp:1740
+msgid "Fast fixed on level 4"
+msgstr "Azkarra, 4. mailan"
+
+#: src/nibbles-window.cpp:1741
+msgid "Medium fixed on level 4"
+msgstr "Tartekoa, 4. mailan"
+
+#: src/nibbles-window.cpp:1742
+msgid "Slow fixed on level 4"
+msgstr "Motela, 4. mailan"
+
+#: src/nibbles-window.cpp:1743
+msgid "Beginner fixed on level 4"
+msgstr "Hasiberria, 4. mailan"
+
+#: src/nibbles-window.cpp:1744
+msgid "Fast with fakes, fixed on level 4"
+msgstr "Azkarra gezurrezkoekin, 4. mailan"
+
+#: src/nibbles-window.cpp:1745
+msgid "Medium with fakes, fixed on level 4"
+msgstr "Tartekoa gezurrezkoekin, 4. mailan"
+
+#: src/nibbles-window.cpp:1746
+msgid "Slow with fakes, fixed on level 4"
+msgstr "Motela gezurrezkoekin, 4. mailan"
+
+#: src/nibbles-window.cpp:1747
+msgid "Beginner with fakes, fixed on level 4"
+msgstr "Hasiberria gezurrezkoekin, 4. mailan"
+
+#: src/nibbles-window.cpp:1748
+msgid "Fast fixed on level 5"
+msgstr "Azkarra, 5. mailan"
+
+#: src/nibbles-window.cpp:1749
+msgid "Medium fixed on level 5"
+msgstr "Tartekoa, 5. mailan"
+
+#: src/nibbles-window.cpp:1750
+msgid "Slow fixed on level 5"
+msgstr "Motela, 5. mailan"
+
+#: src/nibbles-window.cpp:1751
+msgid "Beginner fixed on level 5"
+msgstr "Hasiberria, 5. mailan"
+
+#: src/nibbles-window.cpp:1752
+msgid "Fast with fakes, fixed on level 5"
+msgstr "Azkarra gezurrezkoekin, 5. mailan"
+
+#: src/nibbles-window.cpp:1753
+msgid "Medium with fakes, fixed on level 5"
+msgstr "Tartekoa gezurrezkoekin, 5. mailan"
+
+#: src/nibbles-window.cpp:1754
+msgid "Slow with fakes, fixed on level 5"
+msgstr "Motela gezurrezkoekin, 5. mailan"
+
+#: src/nibbles-window.cpp:1755
+msgid "Beginner with fakes, fixed on level 5"
+msgstr "Hasiberria gezurrezkoekin, 5. mailan"
+
+#: src/nibbles-window.cpp:1756
+msgid "Fast fixed on level 6"
+msgstr "Azkarra, 6. mailan"
+
+#: src/nibbles-window.cpp:1757
+msgid "Medium fixed on level 6"
+msgstr "Tartekoa, 6. mailan"
+
+#: src/nibbles-window.cpp:1758
+msgid "Slow fixed on level 6"
+msgstr "Motela, 6. mailan"
+
+#: src/nibbles-window.cpp:1759
+msgid "Beginner fixed on level 6"
+msgstr "Hasiberria, 6. mailan"
+
+#: src/nibbles-window.cpp:1760
+msgid "Fast with fakes, fixed on level 6"
+msgstr "Azkarra gezurrezkoekin, 6. mailan"
+
+#: src/nibbles-window.cpp:1761
+msgid "Medium with fakes, fixed on level 6"
+msgstr "Tartekoa gezurrezkoekin, 6. mailan"
+
+#: src/nibbles-window.cpp:1762
+msgid "Slow with fakes, fixed on level 6"
+msgstr "Motela gezurrezkoekin, 6. mailan"
+
+#: src/nibbles-window.cpp:1763
+msgid "Beginner with fakes, fixed on level 6"
+msgstr "Hasiberria gezurrezkoekin, 6. mailan"
+
+#: src/nibbles-window.cpp:1764
+msgid "Fast fixed on level 7"
+msgstr "Azkarra, 7. mailan"
+
+#: src/nibbles-window.cpp:1765
+msgid "Medium fixed on level 7"
+msgstr "Tartekoa, 7. mailan"
+
+#: src/nibbles-window.cpp:1766
+msgid "Slow fixed on level 7"
+msgstr "Motela, 7. mailan"
+
+#: src/nibbles-window.cpp:1767
+msgid "Beginner fixed on level 7"
+msgstr "Hasiberria, 7. mailan"
+
+#: src/nibbles-window.cpp:1768
+msgid "Fast with fakes, fixed on level 7"
+msgstr "Azkarra gezurrezkoekin, 7. mailan"
+
+#: src/nibbles-window.cpp:1769
+msgid "Medium with fakes, fixed on level 7"
+msgstr "Tartekoa gezurrezkoekin, 7. mailan"
+
+#: src/nibbles-window.cpp:1770
+msgid "Slow with fakes, fixed on level 7"
+msgstr "Motela gezurrezkoekin, 7. mailan"
+
+#: src/nibbles-window.cpp:1771
+msgid "Beginner with fakes, fixed on level 7"
+msgstr "Hasiberria gezurrezkoekin, 7. mailan"
+
+#: src/nibbles-window.cpp:1772
+msgid "Fast fixed on level 8"
+msgstr "Azkarra, 8. mailan"
+
+#: src/nibbles-window.cpp:1773
+msgid "Medium fixed on level 8"
+msgstr "Tartekoa, 8. mailan"
+
+#: src/nibbles-window.cpp:1774
+msgid "Slow fixed on level 8"
+msgstr "Motela, 8. mailan"
+
+#: src/nibbles-window.cpp:1775
+msgid "Beginner fixed on level 8"
+msgstr "Hasiberria, 8. mailan"
+
+#: src/nibbles-window.cpp:1776
+msgid "Fast with fakes, fixed on level 8"
+msgstr "Azkarra gezurrezkoekin, 8. mailan"
+
+#: src/nibbles-window.cpp:1777
+msgid "Medium with fakes, fixed on level 8"
+msgstr "Tartekoa gezurrezkoekin, 8. mailan"
+
+#: src/nibbles-window.cpp:1778
+msgid "Slow with fakes, fixed on level 8"
+msgstr "Motela gezurrezkoekin, 8. mailan"
+
+#: src/nibbles-window.cpp:1779
+msgid "Beginner with fakes, fixed on level 8"
+msgstr "Hasiberria gezurrezkoekin, 8. mailan"
+
+#: src/nibbles-window.cpp:1780
+msgid "Fast fixed on level 9"
+msgstr "Azkarra, 9. mailan"
+
+#: src/nibbles-window.cpp:1781
+msgid "Medium fixed on level 9"
+msgstr "Tartekoa, 9. mailan"
+
+#: src/nibbles-window.cpp:1782
+msgid "Slow fixed on level 9"
+msgstr "Motela, 9. mailan"
+
+#: src/nibbles-window.cpp:1783
+msgid "Beginner fixed on level 9"
+msgstr "Hasiberria, 9. mailan"
+
+#: src/nibbles-window.cpp:1784
+msgid "Fast with fakes, fixed on level 9"
+msgstr "Azkarra gezurrezkoekin, 9. mailan"
+
+#: src/nibbles-window.cpp:1785
+msgid "Medium with fakes, fixed on level 9"
+msgstr "Tartekoa gezurrezkoekin, 9. mailan"
+
+#: src/nibbles-window.cpp:1786
+msgid "Slow with fakes, fixed on level 9"
+msgstr "Motela gezurrezkoekin, 9. mailan"
+
+#: src/nibbles-window.cpp:1787
+msgid "Beginner with fakes, fixed on level 9"
+msgstr "Hasiberria gezurrezkoekin, 9. mailan"
+
+#: src/nibbles-window.cpp:1788
+msgid "Fast fixed on level 10"
+msgstr "Azkarra, 10. mailan"
+
+#: src/nibbles-window.cpp:1789
+msgid "Medium fixed on level 10"
+msgstr "Tartekoa, 10. mailan"
+
+#: src/nibbles-window.cpp:1790
+msgid "Slow fixed on level 10"
+msgstr "Motela, 10. mailan"
+
+#: src/nibbles-window.cpp:1791
+msgid "Beginner fixed on level 10"
+msgstr "Hasiberria, 10. mailan"
+
+#: src/nibbles-window.cpp:1792
+msgid "Fast with fakes, fixed on level 10"
+msgstr "Azkarra gezurrezkoekin, 10. mailan"
+
+#: src/nibbles-window.cpp:1793
+msgid "Medium with fakes, fixed on level 10"
+msgstr "Tartekoa gezurrezkoekin, 10. mailan"
+
+#: src/nibbles-window.cpp:1794
+msgid "Slow with fakes, fixed on level 10"
+msgstr "Motela gezurrezkoekin, 10. mailan"
+
+#: src/nibbles-window.cpp:1795
+msgid "Beginner with fakes, fixed on level 10"
+msgstr "Hasiberria gezurrezkoekin, 10. mailan"
+
+#: src/nibbles-window.cpp:1796
+msgid "Fast fixed on level 11"
+msgstr "Azkarra, 11. mailan"
+
+#: src/nibbles-window.cpp:1797
+msgid "Medium fixed on level 11"
+msgstr "Tartekoa, 11. mailan"
+
+#: src/nibbles-window.cpp:1798
+msgid "Slow fixed on level 11"
+msgstr "Motela, 11. mailan"
+
+#: src/nibbles-window.cpp:1799
+msgid "Beginner fixed on level 11"
+msgstr "Hasiberria, 11. mailan"
+
+#: src/nibbles-window.cpp:1800
+msgid "Fast with fakes, fixed on level 11"
+msgstr "Azkarra gezurrezkoekin, 11. mailan"
+
+#: src/nibbles-window.cpp:1801
+msgid "Medium with fakes, fixed on level 11"
+msgstr "Tartekoa gezurrezkoekin, 11. mailan"
+
+#: src/nibbles-window.cpp:1802
+msgid "Slow with fakes, fixed on level 11"
+msgstr "Motela gezurrezkoekin, 11. mailan"
+
+#: src/nibbles-window.cpp:1803
+msgid "Beginner with fakes, fixed on level 11"
+msgstr "Hasiberria gezurrezkoekin, 11. mailan"
+
+#: src/nibbles-window.cpp:1804
+msgid "Fast fixed on level 12"
+msgstr "Azkarra, 12. mailan"
+
+#: src/nibbles-window.cpp:1805
+msgid "Medium fixed on level 12"
+msgstr "Tartekoa, 12. mailan"
+
+#: src/nibbles-window.cpp:1806
+msgid "Slow fixed on level 12"
+msgstr "Motela, 12. mailan"
+
+#: src/nibbles-window.cpp:1807
+msgid "Beginner fixed on level 12"
+msgstr "Hasiberria, 12. mailan"
+
+#: src/nibbles-window.cpp:1808
+msgid "Fast with fakes, fixed on level 12"
+msgstr "Azkarra gezurrezkoekin, 12. mailan"
+
+#: src/nibbles-window.cpp:1809
+msgid "Medium with fakes, fixed on level 12"
+msgstr "Tartekoa gezurrezkoekin, 12. mailan"
+
+#: src/nibbles-window.cpp:1810
+msgid "Slow with fakes, fixed on level 12"
+msgstr "Motela gezurrezkoekin, 12. mailan"
+
+#: src/nibbles-window.cpp:1811
+msgid "Beginner with fakes, fixed on level 12"
+msgstr "Hasiberria gezurrezkoekin, 12. mailan"
+
+#: src/nibbles-window.cpp:1812
+msgid "Fast fixed on level 13"
+msgstr "Azkarra, 13. mailan"
+
+#: src/nibbles-window.cpp:1813
+msgid "Medium fixed on level 13"
+msgstr "Tartekoa, 13. mailan"
+
+#: src/nibbles-window.cpp:1814
+msgid "Slow fixed on level 13"
+msgstr "Motela, 13. mailan"
+
+#: src/nibbles-window.cpp:1815
+msgid "Beginner fixed on level 13"
+msgstr "Hasiberria, 13. mailan"
+
+#: src/nibbles-window.cpp:1816
+msgid "Fast with fakes, fixed on level 13"
+msgstr "Azkarra gezurrezkoekin, 13. mailan"
+
+#: src/nibbles-window.cpp:1817
+msgid "Medium with fakes, fixed on level 13"
+msgstr "Tartekoa gezurrezkoekin, 13. mailan"
+
+#: src/nibbles-window.cpp:1818
+msgid "Slow with fakes, fixed on level 13"
+msgstr "Motela gezurrezkoekin, 13. mailan"
+
+#: src/nibbles-window.cpp:1819
+msgid "Beginner with fakes, fixed on level 13"
+msgstr "Hasiberria gezurrezkoekin, 13. mailan"
+
+#: src/nibbles-window.cpp:1820
+msgid "Fast fixed on level 14"
+msgstr "Azkarra, 14. mailan"
+
+#: src/nibbles-window.cpp:1821
+msgid "Medium fixed on level 14"
+msgstr "Tartekoa, 14. mailan"
+
+#: src/nibbles-window.cpp:1822
+msgid "Slow fixed on level 14"
+msgstr "Motela, 14. mailan"
+
+#: src/nibbles-window.cpp:1823
+msgid "Beginner fixed on level 14"
+msgstr "Hasiberria, 14. mailan"
+
+#: src/nibbles-window.cpp:1824
+msgid "Fast with fakes, fixed on level 14"
+msgstr "Azkarra gezurrezkoekin, 14. mailan"
+
+#: src/nibbles-window.cpp:1825
+msgid "Medium with fakes, fixed on level 14"
+msgstr "Tartekoa gezurrezkoekin, 14. mailan"
+
+#: src/nibbles-window.cpp:1826
+msgid "Slow with fakes, fixed on level 14"
+msgstr "Motela gezurrezkoekin, 14. mailan"
+
+#: src/nibbles-window.cpp:1827
+msgid "Beginner with fakes, fixed on level 14"
+msgstr "Hasiberria gezurrezkoekin, 14. mailan"
+
+#: src/nibbles-window.cpp:1828
+msgid "Fast fixed on level 15"
+msgstr "Azkarra, 15. mailan"
+
+#: src/nibbles-window.cpp:1829
+msgid "Medium fixed on level 15"
+msgstr "Tartekoa, 15. mailan"
+
+#: src/nibbles-window.cpp:1830
+msgid "Slow fixed on level 15"
+msgstr "Motela, 15. mailan"
+
+#: src/nibbles-window.cpp:1831
+msgid "Beginner fixed on level 15"
+msgstr "Hasiberria, 15. mailan"
+
+#: src/nibbles-window.cpp:1832
+msgid "Fast with fakes, fixed on level 15"
+msgstr "Azkarra gezurrezkoekin, 15. mailan"
+
+#: src/nibbles-window.cpp:1833
+msgid "Medium with fakes, fixed on level 15"
+msgstr "Tartekoa gezurrezkoekin, 15. mailan"
+
+#: src/nibbles-window.cpp:1834
+msgid "Slow with fakes, fixed on level 15"
+msgstr "Motela gezurrezkoekin, 15. mailan"
+
+#: src/nibbles-window.cpp:1835
+msgid "Beginner with fakes, fixed on level 15"
+msgstr "Hasiberria gezurrezkoekin, 15. mailan"
+
+#: src/nibbles-window.cpp:1836
+msgid "Fast fixed on level 16"
+msgstr "Azkarra, 16. mailan"
+
+#: src/nibbles-window.cpp:1837
+msgid "Medium fixed on level 16"
+msgstr "Tartekoa, 16. mailan"
+
+#: src/nibbles-window.cpp:1838
+msgid "Slow fixed on level 16"
+msgstr "Motela, 16. mailan"
+
+#: src/nibbles-window.cpp:1839
+msgid "Beginner fixed on level 16"
+msgstr "Hasiberria, 16. mailan"
+
+#: src/nibbles-window.cpp:1840
+msgid "Fast with fakes, fixed on level 16"
+msgstr "Azkarra gezurrezkoekin, 16. mailan"
+
+#: src/nibbles-window.cpp:1841
+msgid "Medium with fakes, fixed on level 16"
+msgstr "Tartekoa gezurrezkoekin, 16. mailan"
+
+#: src/nibbles-window.cpp:1842
+msgid "Slow with fakes, fixed on level 16"
+msgstr "Motela gezurrezkoekin, 16. mailan"
+
+#: src/nibbles-window.cpp:1843
+msgid "Beginner with fakes, fixed on level 16"
+msgstr "Hasiberria gezurrezkoekin, 16. mailan"
+
+#: src/nibbles-window.cpp:1844
+msgid "Fast fixed on level 17"
+msgstr "Azkarra, 17. mailan"
+
+#: src/nibbles-window.cpp:1845
+msgid "Medium fixed on level 17"
+msgstr "Tartekoa, 17. mailan"
+
+#: src/nibbles-window.cpp:1846
+msgid "Slow fixed on level 17"
+msgstr "Motela, 17. mailan"
+
+#: src/nibbles-window.cpp:1847
+msgid "Beginner fixed on level 17"
+msgstr "Hasiberria, 17. mailan"
+
+#: src/nibbles-window.cpp:1848
+msgid "Fast with fakes, fixed on level 17"
+msgstr "Azkarra gezurrezkoekin, 17. mailan"
+
+#: src/nibbles-window.cpp:1849
+msgid "Medium with fakes, fixed on level 17"
+msgstr "Tartekoa gezurrezkoekin, 17. mailan"
+
+#: src/nibbles-window.cpp:1850
+msgid "Slow with fakes, fixed on level 17"
+msgstr "Motela gezurrezkoekin, 17. mailan"
+
+#: src/nibbles-window.cpp:1851
+msgid "Beginner with fakes, fixed on level 17"
+msgstr "Hasiberria gezurrezkoekin, 17. mailan"
+
+#: src/nibbles-window.cpp:1852
+msgid "Fast fixed on level 18"
+msgstr "Azkarra, 18. mailan"
+
+#: src/nibbles-window.cpp:1853
+msgid "Medium fixed on level 18"
+msgstr "Tartekoa, 18. mailan"
+
+#: src/nibbles-window.cpp:1854
+msgid "Slow fixed on level 18"
+msgstr "Motela, 18. mailan"
+
+#: src/nibbles-window.cpp:1855
+msgid "Beginner fixed on level 18"
+msgstr "Hasiberria, 18. mailan"
+
+#: src/nibbles-window.cpp:1856
+msgid "Fast with fakes, fixed on level 18"
+msgstr "Azkarra gezurrezkoekin, 18. mailan"
+
+#: src/nibbles-window.cpp:1857
+msgid "Medium with fakes, fixed on level 18"
+msgstr "Tartekoa gezurrezkoekin, 18. mailan"
+
+#: src/nibbles-window.cpp:1858
+msgid "Slow with fakes, fixed on level 18"
+msgstr "Motela gezurrezkoekin, 18. mailan"
+
+#: src/nibbles-window.cpp:1859
+msgid "Beginner with fakes, fixed on level 18"
+msgstr "Hasiberria gezurrezkoekin, 18. mailan"
+
+#: src/nibbles-window.cpp:1860
+msgid "Fast fixed on level 19"
+msgstr "Azkarra, 19. mailan"
+
+#: src/nibbles-window.cpp:1861
+msgid "Medium fixed on level 19"
+msgstr "Tartekoa, 19. mailan"
+
+#: src/nibbles-window.cpp:1862
+msgid "Slow fixed on level 19"
+msgstr "Motela, 19. mailan"
+
+#: src/nibbles-window.cpp:1863
+msgid "Beginner fixed on level 19"
+msgstr "Hasiberria, 19. mailan"
+
+#: src/nibbles-window.cpp:1864
+msgid "Fast with fakes, fixed on level 19"
+msgstr "Azkarra gezurrezkoekin, 19. mailan"
+
+#: src/nibbles-window.cpp:1865
+msgid "Medium with fakes, fixed on level 19"
+msgstr "Tartekoa gezurrezkoekin, 19. mailan"
+
+#: src/nibbles-window.cpp:1866
+msgid "Slow with fakes, fixed on level 19"
+msgstr "Motela gezurrezkoekin, 19. mailan"
+
+#: src/nibbles-window.cpp:1867
+msgid "Beginner with fakes, fixed on level 19"
+msgstr "Hasiberria gezurrezkoekin, 19. mailan"
+
+#: src/nibbles-window.cpp:1868
+msgid "Fast fixed on level 20"
+msgstr "Azkarra, 20. mailan"
+
+#: src/nibbles-window.cpp:1869
+msgid "Medium fixed on level 20"
+msgstr "Tartekoa, 20. mailan"
+
+#: src/nibbles-window.cpp:1870
+msgid "Slow fixed on level 20"
+msgstr "Motela, 20. mailan"
+
+#: src/nibbles-window.cpp:1871
+msgid "Beginner fixed on level 20"
+msgstr "Hasiberria, 20. mailan"
+
+#: src/nibbles-window.cpp:1872
+msgid "Fast with fakes, fixed on level 20"
+msgstr "Azkarra gezurrezkoekin, 20. mailan"
+
+#: src/nibbles-window.cpp:1873
+msgid "Medium with fakes, fixed on level 20"
+msgstr "Tartekoa gezurrezkoekin, 20. mailan"
+
+#: src/nibbles-window.cpp:1874
+msgid "Slow with fakes, fixed on level 20"
+msgstr "Motela gezurrezkoekin, 20. mailan"
+
+#: src/nibbles-window.cpp:1875
+msgid "Beginner with fakes, fixed on level 20"
+msgstr "Hasiberria gezurrezkoekin, 20. mailan"
+
+#: src/nibbles-window.cpp:1876
+msgid "Fast fixed on level 21"
+msgstr "Azkarra, 21. mailan"
+
+#: src/nibbles-window.cpp:1877
+msgid "Medium fixed on level 21"
+msgstr "Tartekoa, 21. mailan"
+
+#: src/nibbles-window.cpp:1878
+msgid "Slow fixed on level 21"
+msgstr "Motela, 21. mailan"
+
+#: src/nibbles-window.cpp:1879
+msgid "Beginner fixed on level 21"
+msgstr "Hasiberria, 21. mailan"
+
+#: src/nibbles-window.cpp:1880
+msgid "Fast with fakes, fixed on level 21"
+msgstr "Azkarra gezurrezkoekin, 21. mailan"
+
+#: src/nibbles-window.cpp:1881
+msgid "Medium with fakes, fixed on level 21"
+msgstr "Tartekoa gezurrezkoekin, 21. mailan"
+
+#: src/nibbles-window.cpp:1882
+msgid "Slow with fakes, fixed on level 21"
+msgstr "Motela gezurrezkoekin, 21. mailan"
+
+#: src/nibbles-window.cpp:1883
+msgid "Beginner with fakes, fixed on level 21"
+msgstr "Hasiberria gezurrezkoekin, 21. mailan"
+
+#: src/nibbles-window.cpp:1884
+msgid "Fast fixed on level 22"
+msgstr "Azkarra, 22. mailan"
+
+#: src/nibbles-window.cpp:1885
+msgid "Medium fixed on level 22"
+msgstr "Tartekoa, 22. mailan"
+
+#: src/nibbles-window.cpp:1886
+msgid "Slow fixed on level 22"
+msgstr "Motela, 22. mailan"
+
+#: src/nibbles-window.cpp:1887
+msgid "Beginner fixed on level 22"
+msgstr "Hasiberria, 22. mailan"
+
+#: src/nibbles-window.cpp:1888
+msgid "Fast with fakes, fixed on level 22"
+msgstr "Azkarra gezurrezkoekin, 22. mailan"
+
+#: src/nibbles-window.cpp:1889
+msgid "Medium with fakes, fixed on level 22"
+msgstr "Tartekoa gezurrezkoekin, 22. mailan"
+
+#: src/nibbles-window.cpp:1890
+msgid "Slow with fakes, fixed on level 22"
+msgstr "Motela gezurrezkoekin, 22. mailan"
+
+#: src/nibbles-window.cpp:1891
+msgid "Beginner with fakes, fixed on level 22"
+msgstr "Hasiberria gezurrezkoekin, 22. mailan"
+
+#: src/nibbles-window.cpp:1892
+msgid "Fast fixed on level 23"
+msgstr "Azkarra, 23. mailan"
+
+#: src/nibbles-window.cpp:1893
+msgid "Medium fixed on level 23"
+msgstr "Tartekoa, 23. mailan"
+
+#: src/nibbles-window.cpp:1894
+msgid "Slow fixed on level 23"
+msgstr "Motela, 23. mailan"
+
+#: src/nibbles-window.cpp:1895
+msgid "Beginner fixed on level 23"
+msgstr "Hasiberria, 23. mailan"
+
+#: src/nibbles-window.cpp:1896
+msgid "Fast with fakes, fixed on level 23"
+msgstr "Azkarra gezurrezkoekin, 23. mailan"
+
+#: src/nibbles-window.cpp:1897
+msgid "Medium with fakes, fixed on level 23"
+msgstr "Tartekoa gezurrezkoekin, 23. mailan"
+
+#: src/nibbles-window.cpp:1898
+msgid "Slow with fakes, fixed on level 23"
+msgstr "Motela gezurrezkoekin, 23. mailan"
+
+#: src/nibbles-window.cpp:1899
+msgid "Beginner with fakes, fixed on level 23"
+msgstr "Hasiberria gezurrezkoekin, 23. mailan"
+
+#: src/nibbles-window.cpp:1900
+msgid "Fast fixed on level 24"
+msgstr "Azkarra, 24. mailan"
+
+#: src/nibbles-window.cpp:1901
+msgid "Medium fixed on level 24"
+msgstr "Tartekoa, 24. mailan"
+
+#: src/nibbles-window.cpp:1902
+msgid "Slow fixed on level 24"
+msgstr "Motela, 24. mailan"
+
+#: src/nibbles-window.cpp:1903
+msgid "Beginner fixed on level 24"
+msgstr "Hasiberria, 24. mailan"
+
+#: src/nibbles-window.cpp:1904
+msgid "Fast with fakes, fixed on level 24"
+msgstr "Azkarra gezurrezkoekin, 24. mailan"
+
+#: src/nibbles-window.cpp:1905
+msgid "Medium with fakes, fixed on level 24"
+msgstr "Tartekoa gezurrezkoekin, 24. mailan"
+
+#: src/nibbles-window.cpp:1906
+msgid "Slow with fakes, fixed on level 24"
+msgstr "Motela gezurrezkoekin, 24. mailan"
+
+#: src/nibbles-window.cpp:1907
+msgid "Beginner with fakes, fixed on level 24"
+msgstr "Hasiberria gezurrezkoekin, 24. mailan"
+
+#: src/nibbles-window.cpp:1908
+msgid "Fast fixed on level 25"
+msgstr "Azkarra, 25. mailan"
+
+#: src/nibbles-window.cpp:1909
+msgid "Medium fixed on level 25"
+msgstr "Tartekoa, 25. mailan"
+
+#: src/nibbles-window.cpp:1910
+msgid "Slow fixed on level 25"
+msgstr "Motela, 25. mailan"
+
+#: src/nibbles-window.cpp:1911
+msgid "Beginner fixed on level 25"
+msgstr "Hasiberria, 25. mailan"
+
+#: src/nibbles-window.cpp:1912
+msgid "Fast with fakes, fixed on level 25"
+msgstr "Azkarra gezurrezkoekin, 25. mailan"
+
+#: src/nibbles-window.cpp:1913
+msgid "Medium with fakes, fixed on level 25"
+msgstr "Tartekoa gezurrezkoekin, 25. mailan"
+
+#: src/nibbles-window.cpp:1914
+msgid "Slow with fakes, fixed on level 25"
+msgstr "Motela gezurrezkoekin, 25. mailan"
+
+#: src/nibbles-window.cpp:1915
+msgid "Beginner with fakes, fixed on level 25"
+msgstr "Hasiberria gezurrezkoekin, 25. mailan"
+
+#: src/nibbles-window.cpp:1916
+msgid "Fast fixed on level 26"
+msgstr "Azkarra, 26. mailan"
+
+#: src/nibbles-window.cpp:1917
+msgid "Medium fixed on level 26"
+msgstr "Tartekoa, 26. mailan"
+
+#: src/nibbles-window.cpp:1918
+msgid "Slow fixed on level 26"
+msgstr "Motela, 26. mailan"
+
+#: src/nibbles-window.cpp:1919
+msgid "Beginner fixed on level 26"
+msgstr "Hasiberria, 26. mailan"
+
+#: src/nibbles-window.cpp:1920
+msgid "Fast with fakes, fixed on level 26"
+msgstr "Azkarra gezurrezkoekin, 26. mailan"
+
+#: src/nibbles-window.cpp:1921
+msgid "Medium with fakes, fixed on level 26"
+msgstr "Tartekoa gezurrezkoekin, 26. mailan"
+
+#: src/nibbles-window.cpp:1922
+msgid "Slow with fakes, fixed on level 26"
+msgstr "Motela gezurrezkoekin, 26. mailan"
+
+#: src/nibbles-window.cpp:1923
+msgid "Beginner with fakes, fixed on level 26"
+msgstr "Hasiberria gezurrezkoekin, 26. mailan"
+
+#: src/nibbles-window.cpp:1924
+msgid "Fast fixed on level 27"
+msgstr "Azkarra, 27. mailan"
+
+#: src/nibbles-window.cpp:1925
+msgid "Medium fixed on level 27"
+msgstr "Tartekoa, 27. mailan"
+
+#: src/nibbles-window.cpp:1926
+msgid "Slow fixed on level 27"
+msgstr "Motela, 27. mailan"
+
+#: src/nibbles-window.cpp:1927
+msgid "Beginner fixed on level 27"
+msgstr "Hasiberria, 27. mailan"
+
+#: src/nibbles-window.cpp:1928
+msgid "Fast with fakes, fixed on level 27"
+msgstr "Azkarra gezurrezkoekin, 27. mailan"
+
+#: src/nibbles-window.cpp:1929
+msgid "Medium with fakes, fixed on level 27"
+msgstr "Tartekoa gezurrezkoekin, 27. mailan"
+
+#: src/nibbles-window.cpp:1930
+msgid "Slow with fakes, fixed on level 27"
+msgstr "Motela gezurrezkoekin, 27. mailan"
+
+#: src/nibbles-window.cpp:1931
+msgid "Beginner with fakes, fixed on level 27"
+msgstr "Hasiberria gezurrezkoekin, 27. mailan"
+
+#: src/nibbles-window.cpp:1932
+msgid "Fast fixed on level 28"
+msgstr "Azkarra, 28. mailan"
+
+#: src/nibbles-window.cpp:1933
+msgid "Medium fixed on level 28"
+msgstr "Tartekoa, 28. mailan"
+
+#: src/nibbles-window.cpp:1934
+msgid "Slow fixed on level 28"
+msgstr "Motela, 28. mailan"
+
+#: src/nibbles-window.cpp:1935
+msgid "Beginner fixed on level 28"
+msgstr "Hasiberria, 28. mailan"
+
+#: src/nibbles-window.cpp:1936
+msgid "Fast with fakes, fixed on level 28"
+msgstr "Azkarra gezurrezkoekin, 28. mailan"
+
+#: src/nibbles-window.cpp:1937
+msgid "Medium with fakes, fixed on level 28"
+msgstr "Tartekoa gezurrezkoekin, 28. mailan"
+
+#: src/nibbles-window.cpp:1938
+msgid "Slow with fakes, fixed on level 28"
+msgstr "Motela gezurrezkoekin, 28. mailan"
+
+#: src/nibbles-window.cpp:1939
+msgid "Beginner with fakes, fixed on level 28"
+msgstr "Hasiberria gezurrezkoekin, 28. mailan"
+
+#: src/nibbles-window.cpp:1940
+msgid "Fast fixed on level 29"
+msgstr "Azkarra, 29. mailan"
+
+#: src/nibbles-window.cpp:1941
+msgid "Medium fixed on level 29"
+msgstr "Tartekoa, 29. mailan"
+
+#: src/nibbles-window.cpp:1942
+msgid "Slow fixed on level 29"
+msgstr "Motela, 29. mailan"
+
+#: src/nibbles-window.cpp:1943
+msgid "Beginner fixed on level 29"
+msgstr "Hasiberria, 29. mailan"
+
+#: src/nibbles-window.cpp:1944
+msgid "Fast with fakes, fixed on level 29"
+msgstr "Azkarra gezurrezkoekin, 29. mailan"
+
+#: src/nibbles-window.cpp:1945
+msgid "Medium with fakes, fixed on level 29"
+msgstr "Tartekoa gezurrezkoekin, 29. mailan"
+
+#: src/nibbles-window.cpp:1946
+msgid "Slow with fakes, fixed on level 29"
+msgstr "Motela gezurrezkoekin, 29. mailan"
+
+#: src/nibbles-window.cpp:1947
+msgid "Beginner with fakes, fixed on level 29"
+msgstr "Hasiberria gezurrezkoekin, 29. mailan"
+
+#: src/nibbles-window.cpp:1948
+msgid "Fast fixed on level 30"
+msgstr "Azkarra, 30. mailan"
+
+#: src/nibbles-window.cpp:1949
+msgid "Medium fixed on level 30"
+msgstr "Tartekoa, 30. mailan"
+
+#: src/nibbles-window.cpp:1950
+msgid "Slow fixed on level 30"
+msgstr "Motela, 30. mailan"
+
+#: src/nibbles-window.cpp:1951
+msgid "Beginner fixed on level 30"
+msgstr "Hasiberria, 30. mailan"
+
+#: src/nibbles-window.cpp:1952
+msgid "Fast with fakes, fixed on level 30"
+msgstr "Azkarra gezurrezkoekin, 30. mailan"
+
+#: src/nibbles-window.cpp:1953
+msgid "Medium with fakes, fixed on level 30"
+msgstr "Tartekoa gezurrezkoekin, 30. mailan"
+
+#: src/nibbles-window.cpp:1954
+msgid "Slow with fakes, fixed on level 30"
+msgstr "Motela gezurrezkoekin, 30. mailan"
+
+#: src/nibbles-window.cpp:1955
+msgid "Beginner with fakes, fixed on level 30"
+msgstr "Hasiberria gezurrezkoekin, 30. mailan"
+
+#: src/nibbles-window.cpp:1956
+msgid "Fast with random levels"
+msgstr "Azkarra ausazko mailekin"
+
+#: src/nibbles-window.cpp:1957
+msgid "Medium with random levels"
+msgstr "Tartekoa ausazko mailekin"
+
+#: src/nibbles-window.cpp:1958
+msgid "Slow with random levels"
+msgstr "Motela ausazko mailekin"
+
+#: src/nibbles-window.cpp:1959
+msgid "Beginner with random levels"
+msgstr "Hasiberria ausazko mailekin"
+
+#: src/nibbles-window.cpp:1960
+msgid "Fast with fakes and random levels"
+msgstr "Azkarra gezurrezkoekin eta ausazko mailekin"
+
+#: src/nibbles-window.cpp:1961
+msgid "Medium with fakes and random levels"
+msgstr "Tartekoa gezurrezkoekin eta ausazko mailekin"
+
+#: src/nibbles-window.cpp:1962
+msgid "Slow with fakes and random levels"
+msgstr "Motela gezurrezkoekin eta ausazko mailekin"
+
+#: src/nibbles-window.cpp:1963
+msgid "Beginner with fakes and random levels"
+msgstr "Hasiberria gezurrezkoekin eta ausazko mailekin"
+
+#. Translators: text displayed at the top of the first column in the high scores dialogue
+#: src/nibbles-window.cpp:1990
+msgid "Rank"
+msgstr "Maila"
+
+#. Translators: text displayed at the top of the second column in the high scores dialogue
+#: src/nibbles-window.cpp:2007
+msgid "Score"
+msgstr "Puntuazioa"
+
+#. Translators: text displayed at the top of the third column in the high scores dialogue
+#: src/nibbles-window.cpp:2024
+msgid "Player"
+msgstr "Jokalaria"
+
+#. Translators: first line of congratulations message for compleating the game
+#: src/view.cpp:358 src/view.cpp:441
+msgid "Congratulations"
+msgstr "Zorionak"
+
+#. Translators: second line of congratulations message for compleating the game
+#: src/view.cpp:361
+msgid "You have completed every level!"
+msgstr "Maila guztiak osatu dituzu"
+
+#. Translators: button to press to finish the game
+#: src/view.cpp:365 src/view.cpp:455
+msgid "_Done"
+msgstr "_Eginda"
+
+#. Translators: button to press to move on to the next level of the game
+#: src/view.cpp:411
+msgid "_Next Level"
+msgstr "_Hurrengo maila"
+
+#. Translators: second line of congratulations message for compleating the game
+#: src/view.cpp:444
+msgid "You have defeated every enemy worm!"
+msgstr "Zizare etsai guztiei irabazi diezu"
+
+#. Translators: game over message
+#: src/view.cpp:451
+msgid "Game Over"
+msgstr "Jokoa amaitu da"
 
 #. Translators: the first worm's name.
-#: src/nibbles-view.vala:691
+#: src/view.cpp:496
 msgid "Worm 1"
 msgstr "1. zizarea"
 
-#. Translators: the seconds worm's name.
-#: src/nibbles-view.vala:694
+#. Translators: the second worm's name.
+#: src/view.cpp:500
 msgid "Worm 2"
 msgstr "2. zizarea"
 
 #. Translators: the third worm's name.
-#: src/nibbles-view.vala:697
+#: src/view.cpp:504
 msgid "Worm 3"
 msgstr "3. zizarea"
 
 #. Translators: the fourth worm's name.
-#: src/nibbles-view.vala:700
+#: src/view.cpp:508
 msgid "Worm 4"
 msgstr "4. zizarea"
 
 #. Translators: the fifth worm's name.
-#: src/nibbles-view.vala:703
+#: src/view.cpp:512
 msgid "Worm 5"
 msgstr "5. zizarea"
 
 #. Translators: the sixth worm's name.
-#: src/nibbles-view.vala:706
+#: src/view.cpp:516
 msgid "Worm 6"
 msgstr "6. zizarea"
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1694
-msgid "red"
-msgstr "gorria"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:535
+msgid "Level one completed."
+msgstr "1. maila osatu da."
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1696
-msgid "green"
-msgstr "berdea"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:538
+msgid "Level two completed."
+msgstr "2. maila osatu da."
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1698
-msgid "blue"
-msgstr "urdina"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:541
+msgid "Level three completed."
+msgstr "3. maila osatu da."
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1700
-msgid "yellow"
-msgstr "horia"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:544
+msgid "Level four completed."
+msgstr "4. maila osatu da."
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1702
-msgid "cyan"
-msgstr "cyana"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:547
+msgid "Level five completed."
+msgstr "5. maila osatu da."
 
-#. Translators: possible color of a worm, as displayed in the Preferences dialog combobox
-#: src/nibbles-view.vala:1704
-msgid "purple"
-msgstr "purpura"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:550
+msgid "Level six completed."
+msgstr "6. maila osatu da."
 
-#. Translators: first line of message displayed in an alert dialog, when the player tries to start a game while one is running
-#: src/nibbles-window.vala:618
-msgid "New Game?"
-msgstr "Joko berria?"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:553
+msgid "Level seven completed."
+msgstr "7. maila osatu da."
 
-#. Translators: second line of message displayed in an alert dialog, when the player tries to start a game while one is running
-#: src/nibbles-window.vala:620
-msgid "If you start a new game, the current one will be lost"
-msgstr "Joko berri bat hasten baduzu, unekoa galduko duzu"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:556
+msgid "Level eight completed."
+msgstr "8. maila osatu da."
 
-#. Translators: cancel button (default) text on the clear scores dialog
-#: src/nibbles-window.vala:622 src/nibbles-window.vala:1303
-msgid "_Cancel"
-msgstr "_Utzi"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:559
+msgid "Level nine completed."
+msgstr "9. maila osatu da."
 
-#. Translators: first line of message displayed in a modal dialog, when the player tries to start a game while one is running
-#: src/nibbles-window.vala:647
-msgid "Are you sure you want to start a new game?"
-msgstr "Ziur zaude joko berria hastea nahi duzula?"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:562
+msgid "Level ten completed."
+msgstr "10. maila osatu da."
 
-#. Translators: second line of message displayed in a modal dialog, when the player tries to start a game while one is running
-#: src/nibbles-window.vala:649
-msgid "If you start a new game, the current one will be lost."
-msgstr "Joko berri bat hasten baduzu, unekoa galduko duzu."
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:565
+msgid "Level eleven completed."
+msgstr "11. maila osatu da."
 
-#. Translators: tooltip of the pause button, when the game is paused
-#: src/nibbles-window.vala:715
-msgid "Resume"
-msgstr "Berrekin"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:568
+msgid "Level twelve completed."
+msgstr "12. maila osatu da."
 
-#. Translators: label of the Pause button, when the game is paused
-#: src/nibbles-window.vala:719
-msgid "_Resume"
-msgstr "_Jarraitu"
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:571
+msgid "Level thirteen completed."
+msgstr "13. maila osatu da."
 
-#. Translators: title of the headerbar, while a game is running; the %d is replaced by the level number
-#: src/nibbles-window.vala:1000 src/nibbles-window.vala:1442
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:574
+msgid "Level fourteen completed."
+msgstr "14. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:577
+msgid "Level fifteen completed."
+msgstr "15. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:580
+msgid "Level sixteen completed."
+msgstr "16. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:583
+msgid "Level seventeen completed."
+msgstr "17. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:586
+msgid "Level eighteen completed."
+msgstr "18. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:589
+msgid "Level nineteen completed."
+msgstr "19. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:592
+msgid "Level twenty completed."
+msgstr "20. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:595
+msgid "Level twenty one completed."
+msgstr "21. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:598
+msgid "Level twenty two completed."
+msgstr "22. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:601
+msgid "Level twenty three completed."
+msgstr "23. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:604
+msgid "Level twenty four completed."
+msgstr "24. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:607
+msgid "Level twenty five completed."
+msgstr "25. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:610
+msgid "Level twenty six completed."
+msgstr "26. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:613
+msgid "Level twenty seven completed."
+msgstr "27. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:616
+msgid "Level twenty eight completed."
+msgstr "28. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:619
+msgid "Level twenty nine completed."
+msgstr "29. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:622
+msgid "Level thirty completed."
+msgstr "30. maila osatu da."
+
+#. Translators: information message indicating the completion of a level
+#: src/view.cpp:625
+msgid "Unknown level completed."
+msgstr "Maila ezezaguna osatu da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:635
+msgid "The next level is level one."
+msgstr "Hurrengo maila 1. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:638
+msgid "The next level is level two."
+msgstr "Hurrengo maila 2. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:641
+msgid "The next level is level three."
+msgstr "Hurrengo maila 3. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:644
+msgid "The next level is level four."
+msgstr "Hurrengo maila 4. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:647
+msgid "The next level is level five."
+msgstr "Hurrengo maila 5. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:650
+msgid "The next level is level six."
+msgstr "Hurrengo maila 6. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:653
+msgid "The next level is level seven."
+msgstr "Hurrengo maila 7. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:656
+msgid "The next level is level eight."
+msgstr "Hurrengo maila 8. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:659
+msgid "The next level is level nine."
+msgstr "Hurrengo maila 9. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:662
+msgid "The next level is level ten."
+msgstr "Hurrengo maila 10. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:665
+msgid "The next level is level eleven."
+msgstr "Hurrengo maila 11. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:668
+msgid "The next level is level twelve."
+msgstr "Hurrengo maila 12. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:671
+msgid "The next level is level thirteen."
+msgstr "Hurrengo maila 13. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:674
+msgid "The next level is level fourteen."
+msgstr "Hurrengo maila 14. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:677
+msgid "The next level is level fifteen."
+msgstr "Hurrengo maila 15. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:680
+msgid "The next level is level sixteen."
+msgstr "Hurrengo maila 16. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:683
+msgid "The next level is level seventeen."
+msgstr "Hurrengo maila 17. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:686
+msgid "The next level is level eighteen."
+msgstr "Hurrengo maila 18. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:689
+msgid "The next level is level nineteen."
+msgstr "Hurrengo maila 19. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:692
+msgid "The next level is level twenty."
+msgstr "Hurrengo maila 20. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:695
+msgid "The next level is level twenty one."
+msgstr "Hurrengo maila 21. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:698
+msgid "The next level is level twenty two."
+msgstr "Hurrengo maila 22. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:701
+msgid "The next level is level twenty three."
+msgstr "Hurrengo maila 23. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:704
+msgid "The next level is level twenty four."
+msgstr "Hurrengo maila 24. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:707
+msgid "The next level is level twenty five."
+msgstr "Hurrengo maila 25. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:710
+msgid "The next level is level twenty six."
+msgstr "Hurrengo maila 26. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:713
+msgid "The next level is level twenty seven."
+msgstr "Hurrengo maila 27. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:716
+msgid "The next level is level twenty eight."
+msgstr "Hurrengo maila 28. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:719
+msgid "The next level is level twenty nine."
+msgstr "Hurrengo maila 29. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:722
+msgid "The next level is level thirty."
+msgstr "Hurrengo maila 30. maila da."
+
+#. Translators: information message indicating the next level in a random level game
+#: src/view.cpp:725
+msgid "The next level is unknown."
+msgstr "Hurrengo maila ezezaguna da."
+
+#. Translators: information message describing the level
+#: src/view.cpp:735
+msgid "level one"
+msgstr "1. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:738
+msgid "level two"
+msgstr "2. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:741
+msgid "level three"
+msgstr "3. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:744
+msgid "level four"
+msgstr "4. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:747
+msgid "level five"
+msgstr "5. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:750
+msgid "level six"
+msgstr "6. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:753
+msgid "level seven"
+msgstr "7. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:756
+msgid "level eight"
+msgstr "8. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:759
+msgid "level nine"
+msgstr "9. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:762
+msgid "level ten"
+msgstr "10. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:765
+msgid "level eleven"
+msgstr "11. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:768
+msgid "level twelve"
+msgstr "12. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:771
+msgid "level thirteen"
+msgstr "13. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:774
+msgid "level fourteen"
+msgstr "14. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:777
+msgid "level fifteen"
+msgstr "15. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:780
+msgid "level sixteen"
+msgstr "16. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:783
+msgid "level seventeen"
+msgstr "17. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:786
+msgid "level eighteen"
+msgstr "18. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:789
+msgid "level nineteen"
+msgstr "19. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:792
+msgid "level twenty"
+msgstr "20. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:795
+msgid "level twenty one"
+msgstr "21. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:798
+msgid "level twenty two"
+msgstr "22. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:801
+msgid "level twenty three"
+msgstr "23. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:804
+msgid "level twenty four"
+msgstr "24. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:807
+msgid "level twenty five"
+msgstr "25. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:810
+msgid "level twenty six"
+msgstr "26. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:813
+msgid "level twenty seven"
+msgstr "27. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:816
+msgid "level twenty eight"
+msgstr "28. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:819
+msgid "level twenty nine"
+msgstr "29. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:822
+msgid "level thirty"
+msgstr "30. maila"
+
+#. Translators: information message describing the level
+#: src/view.cpp:825
+msgid "unknown level"
+msgstr "maila ezezaguna"
+
+#. Translators: information message indicating 3 seconds until the start of play
+#: src/view.cpp:835
+msgid "3"
+msgstr "3"
+
+#. Translators: information message indicating 2 seconds until the start of play
+#: src/view.cpp:838
+msgid "2"
+msgstr "2"
+
+#. Translators: information message indicating 1 second until the start of play
+#: src/view.cpp:841
+msgid "1"
+msgstr "1"
+
+#~ msgid "Enable 3D"
+#~ msgstr "Gaitu 3Da"
+
+#~ msgid "Enable 3D."
+#~ msgstr "Gaitu 3Da."
+
+#~ msgid "Are You Sure?"
+#~ msgstr "Ziur zaude?"
+
+#~ msgid "Yes"
+#~ msgstr "Bai"
+
+#~ msgid "_3D View"
+#~ msgstr "_3D ikuspegia"
+
+#~ msgid "Pause"
+#~ msgstr "Pausatu"
+
+#~ msgid "Paused"
+#~ msgstr "Pausatuta"
+
+#~ msgid "_New Game"
+#~ msgstr "_Joko berria"
+
+#~ msgid "_Pause"
+#~ msgstr "Pau_satu"
+
+#~ msgid "Preferences"
+#~ msgstr "Hobespenak"
+
 #, c-format
-msgid "Level %d"
-msgstr "%d. maila"
+#~ msgid "Player %d"
+#~ msgstr "%d. jokalaria"
 
-#. Translators: The game type displayed on the scores dialog
-#: src/nibbles-window.vala:1042
-msgid "Beginner"
-msgstr "Hasiberria"
+#~ msgid "Set three dimensional view"
+#~ msgstr "Ezarri hiru dimentsiotako ikuspegia"
 
-#: src/nibbles-window.vala:1043
-msgid "Beginner with random levels"
-msgstr "Hasiberria ausazko mailekin"
+#~ msgid "Set two dimensional view"
+#~ msgstr "Ezarri bi dimentsiotako ikuspegia"
 
-#: src/nibbles-window.vala:1044
-msgid "Beginner, fixed on level 1"
-msgstr "Hasiberria, 1. mailan"
+#~ msgid "There could only be between 4 and 6 nibbles."
+#~ msgstr "4 eta 6 nibble artean soilik izan daitezke."
 
-#: src/nibbles-window.vala:1045
-msgid "Beginner, fixed on level 2"
-msgstr "Hasiberria, 2. mailan"
+#~ msgid "Speed should be between 4 (slow) and 1 (fast)."
+#~ msgstr "Abiadurak 4 (motela) eta 1 (azkarra) artekoa izan behar du."
 
-#: src/nibbles-window.vala:1046
-msgid "Beginner, fixed on level 3"
-msgstr "Hasiberria, 3. mailan"
+#~ msgid "red"
+#~ msgstr "gorria"
 
-#: src/nibbles-window.vala:1047
-msgid "Beginner, fixed on level 4"
-msgstr "Hasiberria, 4. mailan"
+#~ msgid "green"
+#~ msgstr "berdea"
 
-#: src/nibbles-window.vala:1048
-msgid "Beginner, fixed on level 5"
-msgstr "Hasiberria, 5. mailan"
+#~ msgid "blue"
+#~ msgstr "urdina"
 
-#: src/nibbles-window.vala:1049
-msgid "Beginner, fixed on level 6"
-msgstr "Hasiberria, 6. mailan"
+#~ msgid "yellow"
+#~ msgstr "horia"
 
-#: src/nibbles-window.vala:1050
-msgid "Beginner, fixed on level 7"
-msgstr "Hasiberria, 7. mailan"
+#~ msgid "cyan"
+#~ msgstr "cyana"
 
-#: src/nibbles-window.vala:1051
-msgid "Beginner, fixed on level 8"
-msgstr "Hasiberria, 8. mailan"
+#~ msgid "purple"
+#~ msgstr "purpura"
 
-#: src/nibbles-window.vala:1052
-msgid "Beginner, fixed on level 9"
-msgstr "Hasiberria, 9. mailan"
+#~ msgid "New Game?"
+#~ msgstr "Joko berria?"
 
-#: src/nibbles-window.vala:1053
-msgid "Beginner, fixed on level 10"
-msgstr "Hasiberria, 10. mailan"
+#~ msgid "If you start a new game, the current one will be lost"
+#~ msgstr "Joko berri bat hasten baduzu, unekoa galduko duzu"
 
-#: src/nibbles-window.vala:1054
-msgid "Beginner, fixed on level 11"
-msgstr "Hasiberria, 11. mailan"
+#~ msgid "_Cancel"
+#~ msgstr "_Utzi"
 
-#: src/nibbles-window.vala:1055
-msgid "Beginner, fixed on level 12"
-msgstr "Hasiberria, 12. mailan"
+#~ msgid "Are you sure you want to start a new game?"
+#~ msgstr "Ziur zaude joko berria hastea nahi duzula?"
 
-#: src/nibbles-window.vala:1056
-msgid "Beginner, fixed on level 13"
-msgstr "Hasiberria, 13. mailan"
+#~ msgid "If you start a new game, the current one will be lost."
+#~ msgstr "Joko berri bat hasten baduzu, unekoa galduko duzu."
 
-#: src/nibbles-window.vala:1057
-msgid "Beginner, fixed on level 14"
-msgstr "Hasiberria, 14. mailan"
+#~ msgid "Resume"
+#~ msgstr "Berrekin"
 
-#: src/nibbles-window.vala:1058
-msgid "Beginner, fixed on level 15"
-msgstr "Hasiberria, 15. mailan"
+#~ msgid "_Resume"
+#~ msgstr "_Jarraitu"
 
-#: src/nibbles-window.vala:1059
-msgid "Beginner, fixed on level 16"
-msgstr "Hasiberria, 16. mailan"
-
-#: src/nibbles-window.vala:1060
-msgid "Beginner, fixed on level 17"
-msgstr "Hasiberria, 17. mailan"
-
-#: src/nibbles-window.vala:1061
-msgid "Beginner, fixed on level 18"
-msgstr "Hasiberria, 18. mailan"
-
-#: src/nibbles-window.vala:1062
-msgid "Beginner, fixed on level 19"
-msgstr "Hasiberria, 19. mailan"
-
-#: src/nibbles-window.vala:1063
-msgid "Beginner, fixed on level 20"
-msgstr "Hasiberria, 20. mailan"
-
-#: src/nibbles-window.vala:1064
-msgid "Beginner, fixed on level 21"
-msgstr "Hasiberria, 21. mailan"
-
-#: src/nibbles-window.vala:1065
-msgid "Beginner, fixed on level 22"
-msgstr "Hasiberria, 22. mailan"
-
-#: src/nibbles-window.vala:1066
-msgid "Beginner, fixed on level 23"
-msgstr "Hasiberria, 23. mailan"
-
-#: src/nibbles-window.vala:1067
-msgid "Beginner, fixed on level 24"
-msgstr "Hasiberria, 24. mailan"
-
-#: src/nibbles-window.vala:1068
-msgid "Beginner, fixed on level 25"
-msgstr "Hasiberria, 25. mailan"
-
-#: src/nibbles-window.vala:1069
-msgid "Beginner, fixed on level 26"
-msgstr "Hasiberria, 26. mailan"
-
-#: src/nibbles-window.vala:1070
-msgid "Beginner with fakes and random levels"
-msgstr "Hasiberria gezurrezkoekin eta ausazko mailekin"
-
-#: src/nibbles-window.vala:1071
-msgid "Beginner with fakes, fixed on level 1"
-msgstr "Hasiberria gezurrezkoekin, 1. mailan"
-
-#: src/nibbles-window.vala:1072
-msgid "Beginner with fakes, fixed on level 2"
-msgstr "Hasiberria gezurrezkoekin, 2. mailan"
-
-#: src/nibbles-window.vala:1073
-msgid "Beginner with fakes, fixed on level 3"
-msgstr "Hasiberria gezurrezkoekin, 3. mailan"
-
-#: src/nibbles-window.vala:1074
-msgid "Beginner with fakes, fixed on level 4"
-msgstr "Hasiberria gezurrezkoekin, 4. mailan"
-
-#: src/nibbles-window.vala:1075
-msgid "Beginner with fakes, fixed on level 5"
-msgstr "Hasiberria gezurrezkoekin, 5. mailan"
-
-#: src/nibbles-window.vala:1076
-msgid "Beginner with fakes, fixed on level 6"
-msgstr "Hasiberria gezurrezkoekin, 6. mailan"
-
-#: src/nibbles-window.vala:1077
-msgid "Beginner with fakes, fixed on level 7"
-msgstr "Hasiberria gezurrezkoekin, 7. mailan"
-
-#: src/nibbles-window.vala:1078
-msgid "Beginner with fakes, fixed on level 8"
-msgstr "Hasiberria gezurrezkoekin, 8. mailan"
-
-#: src/nibbles-window.vala:1079
-msgid "Beginner with fakes, fixed on level 9"
-msgstr "Hasiberria gezurrezkoekin, 9. mailan"
-
-#: src/nibbles-window.vala:1080
-msgid "Beginner with fakes, fixed on level 10"
-msgstr "Hasiberria gezurrezkoekin, 10. mailan"
-
-#: src/nibbles-window.vala:1081
-msgid "Beginner with fakes, fixed on level 11"
-msgstr "Hasiberria gezurrezkoekin, 11. mailan"
-
-#: src/nibbles-window.vala:1082
-msgid "Beginner with fakes, fixed on level 12"
-msgstr "Hasiberria gezurrezkoekin, 12. mailan"
-
-#: src/nibbles-window.vala:1083
-msgid "Beginner with fakes, fixed on level 13"
-msgstr "Hasiberria gezurrezkoekin, 13. mailan"
-
-#: src/nibbles-window.vala:1084
-msgid "Beginner with fakes, fixed on level 14"
-msgstr "Hasiberria gezurrezkoekin, 14. mailan"
-
-#: src/nibbles-window.vala:1085
-msgid "Beginner with fakes, fixed on level 15"
-msgstr "Hasiberria gezurrezkoekin, 15. mailan"
-
-#: src/nibbles-window.vala:1086
-msgid "Beginner with fakes, fixed on level 16"
-msgstr "Hasiberria gezurrezkoekin, 16. mailan"
-
-#: src/nibbles-window.vala:1087
-msgid "Beginner with fakes, fixed on level 17"
-msgstr "Hasiberria gezurrezkoekin, 17. mailan"
-
-#: src/nibbles-window.vala:1088
-msgid "Beginner with fakes, fixed on level 18"
-msgstr "Hasiberria gezurrezkoekin, 18. mailan"
-
-#: src/nibbles-window.vala:1089
-msgid "Beginner with fakes, fixed on level 19"
-msgstr "Hasiberria gezurrezkoekin, 19. mailan"
-
-#: src/nibbles-window.vala:1090
-msgid "Beginner with fakes, fixed on level 20"
-msgstr "Hasiberria gezurrezkoekin, 20. mailan"
-
-#: src/nibbles-window.vala:1091
-msgid "Beginner with fakes, fixed on level 21"
-msgstr "Hasiberria gezurrezkoekin, 21. mailan"
-
-#: src/nibbles-window.vala:1092
-msgid "Beginner with fakes, fixed on level 22"
-msgstr "Hasiberria gezurrezkoekin, 22. mailan"
-
-#: src/nibbles-window.vala:1093
-msgid "Beginner with fakes, fixed on level 23"
-msgstr "Hasiberria gezurrezkoekin, 23. mailan"
-
-#: src/nibbles-window.vala:1094
-msgid "Beginner with fakes, fixed on level 24"
-msgstr "Hasiberria gezurrezkoekin, 24. mailan"
-
-#: src/nibbles-window.vala:1095
-msgid "Beginner with fakes, fixed on level 25"
-msgstr "Hasiberria gezurrezkoekin, 25. mailan"
-
-#: src/nibbles-window.vala:1096
-msgid "Beginner with fakes, fixed on level 26"
-msgstr "Hasiberria gezurrezkoekin, 26. mailan"
-
-#: src/nibbles-window.vala:1097
-msgid "Slow"
-msgstr "Motela"
-
-#: src/nibbles-window.vala:1098
-msgid "Slow with random levels"
-msgstr "Motela ausazko mailekin"
-
-#: src/nibbles-window.vala:1099
-msgid "Slow, fixed on level 1"
-msgstr "Motela, 1. mailan"
-
-#: src/nibbles-window.vala:1100
-msgid "Slow, fixed on level 2"
-msgstr "Motela, 2. mailan"
-
-#: src/nibbles-window.vala:1101
-msgid "Slow, fixed on level 3"
-msgstr "Motela, 3. mailan"
-
-#: src/nibbles-window.vala:1102
-msgid "Slow, fixed on level 4"
-msgstr "Motela, 4. mailan"
-
-#: src/nibbles-window.vala:1103
-msgid "Slow, fixed on level 5"
-msgstr "Motela, 5. mailan"
-
-#: src/nibbles-window.vala:1104
-msgid "Slow, fixed on level 6"
-msgstr "Motela, 6. mailan"
-
-#: src/nibbles-window.vala:1105
-msgid "Slow, fixed on level 7"
-msgstr "Motela, 7. mailan"
-
-#: src/nibbles-window.vala:1106
-msgid "Slow, fixed on level 8"
-msgstr "Motela, 8. mailan"
-
-#: src/nibbles-window.vala:1107
-msgid "Slow, fixed on level 9"
-msgstr "Motela, 9. mailan"
-
-#: src/nibbles-window.vala:1108
-msgid "Slow, fixed on level 10"
-msgstr "Motela, 10. mailan"
-
-#: src/nibbles-window.vala:1109
-msgid "Slow, fixed on level 11"
-msgstr "Motela, 11. mailan"
-
-#: src/nibbles-window.vala:1110
-msgid "Slow, fixed on level 12"
-msgstr "Motela, 12. mailan"
-
-#: src/nibbles-window.vala:1111
-msgid "Slow, fixed on level 13"
-msgstr "Motela, 13. mailan"
-
-#: src/nibbles-window.vala:1112
-msgid "Slow, fixed on level 14"
-msgstr "Motela, 14. mailan"
-
-#: src/nibbles-window.vala:1113
-msgid "Slow, fixed on level 15"
-msgstr "Motela, 15. mailan"
-
-#: src/nibbles-window.vala:1114
-msgid "Slow, fixed on level 16"
-msgstr "Motela, 16. mailan"
-
-#: src/nibbles-window.vala:1115
-msgid "Slow, fixed on level 17"
-msgstr "Motela, 17. mailan"
-
-#: src/nibbles-window.vala:1116
-msgid "Slow, fixed on level 18"
-msgstr "Motela, 18. mailan"
-
-#: src/nibbles-window.vala:1117
-msgid "Slow, fixed on level 19"
-msgstr "Motela, 19. mailan"
-
-#: src/nibbles-window.vala:1118
-msgid "Slow, fixed on level 20"
-msgstr "Motela, 20. mailan"
-
-#: src/nibbles-window.vala:1119
-msgid "Slow, fixed on level 21"
-msgstr "Motela, 21. mailan"
-
-#: src/nibbles-window.vala:1120
-msgid "Slow, fixed on level 22"
-msgstr "Motela, 22. mailan"
-
-#: src/nibbles-window.vala:1121
-msgid "Slow, fixed on level 23"
-msgstr "Motela, 23. mailan"
-
-#: src/nibbles-window.vala:1122
-msgid "Slow, fixed on level 24"
-msgstr "Motela, 24. mailan"
-
-#: src/nibbles-window.vala:1123
-msgid "Slow, fixed on level 25"
-msgstr "Motela, 25. mailan"
-
-#: src/nibbles-window.vala:1124
-msgid "Slow, fixed on level 26"
-msgstr "Motela, 26. mailan"
-
-#: src/nibbles-window.vala:1125
-msgid "Slow with fakes and random levels"
-msgstr "Motela gezurrezkoekin eta ausazko mailekin"
-
-#: src/nibbles-window.vala:1126
-msgid "Slow with fakes, fixed on level 1"
-msgstr "Motela gezurrezkoekin, 1. mailan"
-
-#: src/nibbles-window.vala:1127
-msgid "Slow with fakes, fixed on level 2"
-msgstr "Motela gezurrezkoekin, 2. mailan"
-
-#: src/nibbles-window.vala:1128
-msgid "Slow with fakes, fixed on level 3"
-msgstr "Motela gezurrezkoekin, 3. mailan"
-
-#: src/nibbles-window.vala:1129
-msgid "Slow with fakes, fixed on level 4"
-msgstr "Motela gezurrezkoekin, 4. mailan"
-
-#: src/nibbles-window.vala:1130
-msgid "Slow with fakes, fixed on level 5"
-msgstr "Motela gezurrezkoekin, 5. mailan"
-
-#: src/nibbles-window.vala:1131
-msgid "Slow with fakes, fixed on level 6"
-msgstr "Motela gezurrezkoekin, 6. mailan"
-
-#: src/nibbles-window.vala:1132
-msgid "Slow with fakes, fixed on level 7"
-msgstr "Motela gezurrezkoekin, 7. mailan"
-
-#: src/nibbles-window.vala:1133
-msgid "Slow with fakes, fixed on level 8"
-msgstr "Motela gezurrezkoekin, 8. mailan"
-
-#: src/nibbles-window.vala:1134
-msgid "Slow with fakes, fixed on level 9"
-msgstr "Motela gezurrezkoekin, 9. mailan"
-
-#: src/nibbles-window.vala:1135
-msgid "Slow with fakes, fixed on level 10"
-msgstr "Motela gezurrezkoekin, 10. mailan"
-
-#: src/nibbles-window.vala:1136
-msgid "Slow with fakes, fixed on level 11"
-msgstr "Motela gezurrezkoekin, 11. mailan"
-
-#: src/nibbles-window.vala:1137
-msgid "Slow with fakes, fixed on level 12"
-msgstr "Motela gezurrezkoekin, 12. mailan"
-
-#: src/nibbles-window.vala:1138
-msgid "Slow with fakes, fixed on level 13"
-msgstr "Motela gezurrezkoekin, 13. mailan"
-
-#: src/nibbles-window.vala:1139
-msgid "Slow with fakes, fixed on level 14"
-msgstr "Motela gezurrezkoekin, 14. mailan"
-
-#: src/nibbles-window.vala:1140
-msgid "Slow with fakes, fixed on level 15"
-msgstr "Motela gezurrezkoekin, 15. mailan"
-
-#: src/nibbles-window.vala:1141
-msgid "Slow with fakes, fixed on level 16"
-msgstr "Motela gezurrezkoekin, 16. mailan"
-
-#: src/nibbles-window.vala:1142
-msgid "Slow with fakes, fixed on level 17"
-msgstr "Motela gezurrezkoekin, 17. mailan"
-
-#: src/nibbles-window.vala:1143
-msgid "Slow with fakes, fixed on level 18"
-msgstr "Motela gezurrezkoekin, 18. mailan"
-
-#: src/nibbles-window.vala:1144
-msgid "Slow with fakes, fixed on level 19"
-msgstr "Motela gezurrezkoekin, 19. mailan"
-
-#: src/nibbles-window.vala:1145
-msgid "Slow with fakes, fixed on level 20"
-msgstr "Motela gezurrezkoekin, 20. mailan"
-
-#: src/nibbles-window.vala:1146
-msgid "Slow with fakes, fixed on level 21"
-msgstr "Motela gezurrezkoekin, 21. mailan"
-
-#: src/nibbles-window.vala:1147
-msgid "Slow with fakes, fixed on level 22"
-msgstr "Motela gezurrezkoekin, 22. mailan"
-
-#: src/nibbles-window.vala:1148
-msgid "Slow with fakes, fixed on level 23"
-msgstr "Motela gezurrezkoekin, 23. mailan"
-
-#: src/nibbles-window.vala:1149
-msgid "Slow with fakes, fixed on level 24"
-msgstr "Motela gezurrezkoekin, 24. mailan"
-
-#: src/nibbles-window.vala:1150
-msgid "Slow with fakes, fixed on level 25"
-msgstr "Motela gezurrezkoekin, 25. mailan"
-
-#: src/nibbles-window.vala:1151
-msgid "Slow with fakes, fixed on level 26"
-msgstr "Motela gezurrezkoekin, 26. mailan"
-
-#: src/nibbles-window.vala:1152
-msgid "Medium"
-msgstr "Tartekoa"
-
-#: src/nibbles-window.vala:1153
-msgid "Medium with random levels"
-msgstr "Tartekoa ausazko mailekin"
-
-#: src/nibbles-window.vala:1154
-msgid "Medium, fixed on level 1"
-msgstr "Tartekoa, 1. mailan"
-
-#: src/nibbles-window.vala:1155
-msgid "Medium, fixed on level 2"
-msgstr "Tartekoa, 2. mailan"
-
-#: src/nibbles-window.vala:1156
-msgid "Medium, fixed on level 3"
-msgstr "Tartekoa, 3. mailan"
-
-#: src/nibbles-window.vala:1157
-msgid "Medium, fixed on level 4"
-msgstr "Tartekoa, 4. mailan"
-
-#: src/nibbles-window.vala:1158
-msgid "Medium, fixed on level 5"
-msgstr "Tartekoa, 5. mailan"
-
-#: src/nibbles-window.vala:1159
-msgid "Medium, fixed on level 6"
-msgstr "Tartekoa, 6. mailan"
-
-#: src/nibbles-window.vala:1160
-msgid "Medium, fixed on level 7"
-msgstr "Tartekoa, 7. mailan"
-
-#: src/nibbles-window.vala:1161
-msgid "Medium, fixed on level 8"
-msgstr "Tartekoa, 8. mailan"
-
-#: src/nibbles-window.vala:1162
-msgid "Medium, fixed on level 9"
-msgstr "Tartekoa, 9. mailan"
-
-#: src/nibbles-window.vala:1163
-msgid "Medium, fixed on level 10"
-msgstr "Tartekoa, 10. mailan"
-
-#: src/nibbles-window.vala:1164
-msgid "Medium, fixed on level 11"
-msgstr "Tartekoa, 11. mailan"
-
-#: src/nibbles-window.vala:1165
-msgid "Medium, fixed on level 12"
-msgstr "Tartekoa, 12. mailan"
-
-#: src/nibbles-window.vala:1166
-msgid "Medium, fixed on level 13"
-msgstr "Tartekoa, 13. mailan"
-
-#: src/nibbles-window.vala:1167
-msgid "Medium, fixed on level 14"
-msgstr "Tartekoa, 14. mailan"
-
-#: src/nibbles-window.vala:1168
-msgid "Medium, fixed on level 15"
-msgstr "Tartekoa, 15. mailan"
-
-#: src/nibbles-window.vala:1169
-msgid "Medium, fixed on level 16"
-msgstr "Tartekoa, 16. mailan"
-
-#: src/nibbles-window.vala:1170
-msgid "Medium, fixed on level 17"
-msgstr "Tartekoa, 17. mailan"
-
-#: src/nibbles-window.vala:1171
-msgid "Medium, fixed on level 18"
-msgstr "Tartekoa, 18. mailan"
-
-#: src/nibbles-window.vala:1172
-msgid "Medium, fixed on level 19"
-msgstr "Tartekoa, 19. mailan"
-
-#: src/nibbles-window.vala:1173
-msgid "Medium, fixed on level 20"
-msgstr "Tartekoa, 20. mailan"
-
-#: src/nibbles-window.vala:1174
-msgid "Medium, fixed on level 21"
-msgstr "Tartekoa, 21. mailan"
-
-#: src/nibbles-window.vala:1175
-msgid "Medium, fixed on level 22"
-msgstr "Tartekoa, 22. mailan"
-
-#: src/nibbles-window.vala:1176
-msgid "Medium, fixed on level 23"
-msgstr "Tartekoa, 23. mailan"
-
-#: src/nibbles-window.vala:1177
-msgid "Medium, fixed on level 24"
-msgstr "Tartekoa, 24. mailan"
-
-#: src/nibbles-window.vala:1178
-msgid "Medium, fixed on level 25"
-msgstr "Tartekoa, 25. mailan"
-
-#: src/nibbles-window.vala:1179
-msgid "Medium, fixed on level 26"
-msgstr "Tartekoa, 26. mailan"
-
-#: src/nibbles-window.vala:1180
-msgid "Medium with fakes and random levels"
-msgstr "Tartekoa gezurrezkoekin eta ausazko mailekin"
-
-#: src/nibbles-window.vala:1181
-msgid "Medium with fakes, fixed on level 1"
-msgstr "Tartekoa gezurrezkoekin, 1. mailan"
-
-#: src/nibbles-window.vala:1182
-msgid "Medium with fakes, fixed on level 2"
-msgstr "Tartekoa gezurrezkoekin, 2. mailan"
-
-#: src/nibbles-window.vala:1183
-msgid "Medium with fakes, fixed on level 3"
-msgstr "Tartekoa gezurrezkoekin, 3. mailan"
-
-#: src/nibbles-window.vala:1184
-msgid "Medium with fakes, fixed on level 4"
-msgstr "Tartekoa gezurrezkoekin, 4. mailan"
-
-#: src/nibbles-window.vala:1185
-msgid "Medium with fakes, fixed on level 5"
-msgstr "Tartekoa gezurrezkoekin, 5. mailan"
-
-#: src/nibbles-window.vala:1186
-msgid "Medium with fakes, fixed on level 6"
-msgstr "Tartekoa gezurrezkoekin, 6. mailan"
-
-#: src/nibbles-window.vala:1187
-msgid "Medium with fakes, fixed on level 7"
-msgstr "Tartekoa gezurrezkoekin, 7. mailan"
-
-#: src/nibbles-window.vala:1188
-msgid "Medium with fakes, fixed on level 8"
-msgstr "Tartekoa gezurrezkoekin, 8. mailan"
-
-#: src/nibbles-window.vala:1189
-msgid "Medium with fakes, fixed on level 9"
-msgstr "Tartekoa gezurrezkoekin, 9. mailan"
-
-#: src/nibbles-window.vala:1190
-msgid "Medium with fakes, fixed on level 10"
-msgstr "Tartekoa gezurrezkoekin, 10. mailan"
-
-#: src/nibbles-window.vala:1191
-msgid "Medium with fakes, fixed on level 11"
-msgstr "Tartekoa gezurrezkoekin, 11. mailan"
-
-#: src/nibbles-window.vala:1192
-msgid "Medium with fakes, fixed on level 12"
-msgstr "Tartekoa gezurrezkoekin, 12. mailan"
-
-#: src/nibbles-window.vala:1193
-msgid "Medium with fakes, fixed on level 13"
-msgstr "Tartekoa gezurrezkoekin, 13. mailan"
-
-#: src/nibbles-window.vala:1194
-msgid "Medium with fakes, fixed on level 14"
-msgstr "Tartekoa gezurrezkoekin, 14. mailan"
-
-#: src/nibbles-window.vala:1195
-msgid "Medium with fakes, fixed on level 15"
-msgstr "Tartekoa gezurrezkoekin, 15. mailan"
-
-#: src/nibbles-window.vala:1196
-msgid "Medium with fakes, fixed on level 16"
-msgstr "Tartekoa gezurrezkoekin, 16. mailan"
-
-#: src/nibbles-window.vala:1197
-msgid "Medium with fakes, fixed on level 17"
-msgstr "Tartekoa gezurrezkoekin, 17. mailan"
-
-#: src/nibbles-window.vala:1198
-msgid "Medium with fakes, fixed on level 18"
-msgstr "Tartekoa gezurrezkoekin, 18. mailan"
-
-#: src/nibbles-window.vala:1199
-msgid "Medium with fakes, fixed on level 19"
-msgstr "Tartekoa gezurrezkoekin, 19. mailan"
-
-#: src/nibbles-window.vala:1200
-msgid "Medium with fakes, fixed on level 20"
-msgstr "Tartekoa gezurrezkoekin, 20. mailan"
-
-#: src/nibbles-window.vala:1201
-msgid "Medium with fakes, fixed on level 21"
-msgstr "Tartekoa gezurrezkoekin, 21. mailan"
-
-#: src/nibbles-window.vala:1202
-msgid "Medium with fakes, fixed on level 22"
-msgstr "Tartekoa gezurrezkoekin, 22. mailan"
-
-#: src/nibbles-window.vala:1203
-msgid "Medium with fakes, fixed on level 23"
-msgstr "Tartekoa gezurrezkoekin, 23. mailan"
-
-#: src/nibbles-window.vala:1204
-msgid "Medium with fakes, fixed on level 24"
-msgstr "Tartekoa gezurrezkoekin, 24. mailan"
-
-#: src/nibbles-window.vala:1205
-msgid "Medium with fakes, fixed on level 25"
-msgstr "Tartekoa gezurrezkoekin, 25. mailan"
-
-#: src/nibbles-window.vala:1206
-msgid "Medium with fakes, fixed on level 26"
-msgstr "Tartekoa gezurrezkoekin, 26. mailan"
-
-#: src/nibbles-window.vala:1207
-msgid "Fast"
-msgstr "Azkarra"
-
-#: src/nibbles-window.vala:1208
-msgid "Fast with random levels"
-msgstr "Azkarra ausazko mailekin"
-
-#: src/nibbles-window.vala:1209
-msgid "Fast, fixed on level 1"
-msgstr "Azkarra, 1. mailan"
-
-#: src/nibbles-window.vala:1210
-msgid "Fast, fixed on level 2"
-msgstr "Azkarra, 2. mailan"
-
-#: src/nibbles-window.vala:1211
-msgid "Fast, fixed on level 3"
-msgstr "Azkarra, 3. mailan"
-
-#: src/nibbles-window.vala:1212
-msgid "Fast, fixed on level 4"
-msgstr "Azkarra, 4. mailan"
-
-#: src/nibbles-window.vala:1213
-msgid "Fast, fixed on level 5"
-msgstr "Azkarra, 5. mailan"
-
-#: src/nibbles-window.vala:1214
-msgid "Fast, fixed on level 6"
-msgstr "Azkarra, 6. mailan"
-
-#: src/nibbles-window.vala:1215
-msgid "Fast, fixed on level 7"
-msgstr "Azkarra, 7. mailan"
-
-#: src/nibbles-window.vala:1216
-msgid "Fast, fixed on level 8"
-msgstr "Azkarra, 8. mailan"
-
-#: src/nibbles-window.vala:1217
-msgid "Fast, fixed on level 9"
-msgstr "Azkarra, 9. mailan"
-
-#: src/nibbles-window.vala:1218
-msgid "Fast, fixed on level 10"
-msgstr "Azkarra, 10. mailan"
-
-#: src/nibbles-window.vala:1219
-msgid "Fast, fixed on level 11"
-msgstr "Azkarra, 11. mailan"
-
-#: src/nibbles-window.vala:1220
-msgid "Fast, fixed on level 12"
-msgstr "Azkarra, 12. mailan"
-
-#: src/nibbles-window.vala:1221
-msgid "Fast, fixed on level 13"
-msgstr "Azkarra, 13. mailan"
-
-#: src/nibbles-window.vala:1222
-msgid "Fast, fixed on level 14"
-msgstr "Azkarra, 14. mailan"
-
-#: src/nibbles-window.vala:1223
-msgid "Fast, fixed on level 15"
-msgstr "Azkarra, 15. mailan"
-
-#: src/nibbles-window.vala:1224
-msgid "Fast, fixed on level 16"
-msgstr "Azkarra, 16. mailan"
-
-#: src/nibbles-window.vala:1225
-msgid "Fast, fixed on level 17"
-msgstr "Azkarra, 17. mailan"
-
-#: src/nibbles-window.vala:1226
-msgid "Fast, fixed on level 18"
-msgstr "Azkarra, 18. mailan"
-
-#: src/nibbles-window.vala:1227
-msgid "Fast, fixed on level 19"
-msgstr "Azkarra, 19. mailan"
-
-#: src/nibbles-window.vala:1228
-msgid "Fast, fixed on level 20"
-msgstr "Azkarra, 20. mailan"
-
-#: src/nibbles-window.vala:1229
-msgid "Fast, fixed on level 21"
-msgstr "Azkarra, 21. mailan"
-
-#: src/nibbles-window.vala:1230
-msgid "Fast, fixed on level 22"
-msgstr "Azkarra, 22. mailan"
-
-#: src/nibbles-window.vala:1231
-msgid "Fast, fixed on level 23"
-msgstr "Azkarra, 23. mailan"
-
-#: src/nibbles-window.vala:1232
-msgid "Fast, fixed on level 24"
-msgstr "Azkarra, 24. mailan"
-
-#: src/nibbles-window.vala:1233
-msgid "Fast, fixed on level 25"
-msgstr "Azkarra, 25. mailan"
-
-#: src/nibbles-window.vala:1234
-msgid "Fast, fixed on level 26"
-msgstr "Azkarra, 26. mailan"
-
-#: src/nibbles-window.vala:1235
-msgid "Fast with fakes and random levels"
-msgstr "Azkarra gezurrezkoekin eta ausazko mailekin"
-
-#: src/nibbles-window.vala:1236
-msgid "Fast with fakes, fixed on level 1"
-msgstr "Azkarra gezurrezkoekin, 1. mailan"
-
-#: src/nibbles-window.vala:1237
-msgid "Fast with fakes, fixed on level 2"
-msgstr "Azkarra gezurrezkoekin, 2. mailan"
-
-#: src/nibbles-window.vala:1238
-msgid "Fast with fakes, fixed on level 3"
-msgstr "Azkarra gezurrezkoekin, 3. mailan"
-
-#: src/nibbles-window.vala:1239
-msgid "Fast with fakes, fixed on level 4"
-msgstr "Azkarra gezurrezkoekin, 4. mailan"
-
-#: src/nibbles-window.vala:1240
-msgid "Fast with fakes, fixed on level 5"
-msgstr "Azkarra gezurrezkoekin, 5. mailan"
-
-#: src/nibbles-window.vala:1241
-msgid "Fast with fakes, fixed on level 6"
-msgstr "Azkarra gezurrezkoekin, 6. mailan"
-
-#: src/nibbles-window.vala:1242
-msgid "Fast with fakes, fixed on level 7"
-msgstr "Azkarra gezurrezkoekin, 7. mailan"
-
-#: src/nibbles-window.vala:1243
-msgid "Fast with fakes, fixed on level 8"
-msgstr "Azkarra gezurrezkoekin, 8. mailan"
-
-#: src/nibbles-window.vala:1244
-msgid "Fast with fakes, fixed on level 9"
-msgstr "Azkarra gezurrezkoekin, 9. mailan"
-
-#: src/nibbles-window.vala:1245
-msgid "Fast with fakes, fixed on level 10"
-msgstr "Azkarra gezurrezkoekin, 10. mailan"
-
-#: src/nibbles-window.vala:1246
-msgid "Fast with fakes, fixed on level 11"
-msgstr "Azkarra gezurrezkoekin, 11. mailan"
-
-#: src/nibbles-window.vala:1247
-msgid "Fast with fakes, fixed on level 12"
-msgstr "Azkarra gezurrezkoekin, 12. mailan"
-
-#: src/nibbles-window.vala:1248
-msgid "Fast with fakes, fixed on level 13"
-msgstr "Azkarra gezurrezkoekin, 13. mailan"
-
-#: src/nibbles-window.vala:1249
-msgid "Fast with fakes, fixed on level 14"
-msgstr "Azkarra gezurrezkoekin, 14. mailan"
-
-#: src/nibbles-window.vala:1250
-msgid "Fast with fakes, fixed on level 15"
-msgstr "Azkarra gezurrezkoekin, 15. mailan"
-
-#: src/nibbles-window.vala:1251
-msgid "Fast with fakes, fixed on level 16"
-msgstr "Azkarra gezurrezkoekin, 16. mailan"
-
-#: src/nibbles-window.vala:1252
-msgid "Fast with fakes, fixed on level 17"
-msgstr "Azkarra gezurrezkoekin, 17. mailan"
-
-#: src/nibbles-window.vala:1253
-msgid "Fast with fakes, fixed on level 18"
-msgstr "Azkarra gezurrezkoekin, 18. mailan"
-
-#: src/nibbles-window.vala:1254
-msgid "Fast with fakes, fixed on level 19"
-msgstr "Azkarra gezurrezkoekin, 19. mailan"
-
-#: src/nibbles-window.vala:1255
-msgid "Fast with fakes, fixed on level 20"
-msgstr "Azkarra gezurrezkoekin, 20. mailan"
-
-#: src/nibbles-window.vala:1256
-msgid "Fast with fakes, fixed on level 21"
-msgstr "Azkarra gezurrezkoekin, 21. mailan"
-
-#: src/nibbles-window.vala:1257
-msgid "Fast with fakes, fixed on level 22"
-msgstr "Azkarra gezurrezkoekin, 22. mailan"
-
-#: src/nibbles-window.vala:1258
-msgid "Fast with fakes, fixed on level 23"
-msgstr "Azkarra gezurrezkoekin, 23. mailan"
-
-#: src/nibbles-window.vala:1259
-msgid "Fast with fakes, fixed on level 24"
-msgstr "Azkarra gezurrezkoekin, 24. mailan"
-
-#: src/nibbles-window.vala:1260
-msgid "Fast with fakes, fixed on level 25"
-msgstr "Azkarra gezurrezkoekin, 25. mailan"
-
-#: src/nibbles-window.vala:1261
-msgid "Fast with fakes, fixed on level 26"
-msgstr "Azkarra gezurrezkoekin, 26. mailan"
-
-#. Translators: question displayed on the clear scores dialog
-#: src/nibbles-window.vala:1294
-msgid "Clear Scores?"
-msgstr "Garbitu puntuazioak?"
-
-#. Translators: confirm question displayed on the clear scores dialog when there is only one categorie’s scores to clear
-#: src/nibbles-window.vala:1297
-msgid "Clear these high scores?"
-msgstr "Garbitu puntuazio altu hauek?"
-
-#. Translators: confirm question displayed on the clear scores dialog when there is multiple categories' scores to clear
-#: src/nibbles-window.vala:1300
-msgid "Clear these high scores or all high scores?"
-msgstr "Garbitu puntuazio altu hauek ala puntuazio altu guztiak?"
-
-#. Translators: confirm button text on the clear scores dialog to clear one categorie's high scores
-#: src/nibbles-window.vala:1306
-msgid "Clear"
-msgstr "Garbitu"
-
-#. Translators: confirm button text on the clear scores dialog to clear all high scores
-#: src/nibbles-window.vala:1309
-msgid "Clear all"
-msgstr "Garbitu denak"
-
-#. Translators: label that appears at the end of a level; the %d is the number of the level that was completed
-#: src/nibbles-window.vala:1413
 #, c-format
-msgid "Level %d Completed!"
-msgstr "%d. maila osatu da."
+#~ msgid "Level %d"
+#~ msgstr "%d. maila"
 
-#. Translators: label of a button that appears at the end of a level; starts next level
-#: src/nibbles-window.vala:1424
-msgid "_Next Level"
-msgstr "_Hurrengo maila"
+#~ msgid "Clear Scores?"
+#~ msgstr "Garbitu puntuazioak?"
 
-#. Translators: label displayed at the end of a level, if the player finished all the levels
-#: src/nibbles-window.vala:1477
-msgid "Congratulations!"
-msgstr "Zorionak!"
+#~ msgid "Clear these high scores?"
+#~ msgstr "Garbitu puntuazio altu hauek?"
 
-#. Translators: label displayed at the end of a level, if the player did not finished all the levels
-#: src/nibbles-window.vala:1480
-msgid "Game Over!"
-msgstr "Amaitu da!"
+#~ msgid "Clear these high scores or all high scores?"
+#~ msgstr "Garbitu puntuazio altu hauek ala puntuazio altu guztiak?"
 
-#. Translators: label displayed at the end of a level, if the player finished all the levels
-#: src/nibbles-window.vala:1491
-msgid "You have completed the game."
-msgstr "Jokoa osatu duzu."
+#~ msgid "Clear"
+#~ msgstr "Garbitu"
 
-#: src/nibbles-window.vala:1501
+#~ msgid "Clear all"
+#~ msgstr "Garbitu denak"
+
 #, c-format
-msgid "%d Point"
-msgid_plural "%d Points"
-msgstr[0] "Puntu %d"
-msgstr[1] "%d puntu"
+#~ msgid "%d Point"
+#~ msgid_plural "%d Points"
+#~ msgstr[0] "Puntu %d"
+#~ msgstr[1] "%d puntu"
 
-#. Translators: label displayed at the end of a level, if the player did not score enough to have its score saved
-#: src/nibbles-window.vala:1512
 #, c-format
-msgid "(%ld more points to reach the leaderboard)"
-msgstr "(%ld puntu gehiago aurrendari izateko)"
+#~ msgid "(%ld more points to reach the leaderboard)"
+#~ msgstr "(%ld puntu gehiago aurrendari izateko)"
 
-#. Translators: label of a button displayed at the end of a level; restarts the game
-#: src/nibbles-window.vala:1519
-msgid "_Play Again"
-msgstr "Jokatu _berriro"
+#~ msgid "_Play Again"
+#~ msgstr "Jokatu _berriro"
 
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game only with humans, appearing when there are 4 humans set
-#: src/players.vala:40
-msgid "0"
-msgstr "0"
+#~ msgid "0"
+#~ msgstr "0"
 
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with four AIs, appearing when there are 1 or 2 humans set
-#: src/players.vala:52
-msgid "4"
-msgstr "4"
+#~ msgid "4"
+#~ msgstr "4"
 
-#. Translators: in the "Number of players" configuration screen, label of a button allowing to play game with five AIs, appearing when there is only 1 human set
-#: src/players.vala:55
-msgid "5"
-msgstr "5"
+#~ msgid "5"
+#~ msgstr "5"
 
-#. Translators: text displayed under the game view, presenting the number of remaining lives; the %d is replaced by the number that identifies the player
-#: src/scoreboard.vala:62
 #, c-format
-msgid "Worm %d"
-msgstr "%d. zizarea"
+#~ msgid "Worm %d"
+#~ msgstr "%d. zizarea"
 
 #~ msgid "_Enable fake bonuses."
 #~ msgstr "_Gaitu gainordain faltsuak"
-
-#~ msgid "Select Your Color"
-#~ msgstr "Hautatu zure kolorea"
 
 #~ msgid ""
 #~ "Are you sure you want to start a new game?\n"
@@ -1927,9 +2541,6 @@ msgstr "%d. zizarea"
 
 #~ msgid "GNOME Nibbles"
 #~ msgstr "GNOME Nibbles"
-
-#~ msgid "Player"
-#~ msgstr "Jokalaria"
 
 #~ msgid "_Preferences"
 #~ msgstr "_Hobespenak"
